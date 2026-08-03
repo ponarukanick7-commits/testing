@@ -1,0 +1,59 @@
+{
+  "updated": "2026-08-02",
+  "source": "framework tanker/container tab narrative + Clarksons SIW #1734 highlights",
+  "ports": [
+    {
+      "name": "ロッテルダム",
+      "name_en": "Rotterdam",
+      "lat": 51.9,
+      "lon": 4.1,
+      "level": "normal",
+      "note": "現時点で深刻な滞船報告なし。紅海本格再開時は2-3週間の混雑集中が予測されている（Xeneta）。"
+    },
+    {
+      "name": "アントワープ",
+      "name_en": "Antwerp",
+      "lat": 51.2,
+      "lon": 4.4,
+      "level": "normal",
+      "note": "ロッテルダムと同様、紅海再開時の混雑集中候補として監視対象。"
+    },
+    {
+      "name": "シンガポール",
+      "name_en": "Singapore",
+      "lat": 1.3,
+      "lon": 103.8,
+      "level": "normal",
+      "note": "マラッカ海峡ハブ。現時点で構造的な混雑報告なし。"
+    },
+    {
+      "name": "上海／寧波",
+      "name_en": "Shanghai / Ningbo",
+      "lat": 30.6,
+      "lon": 121.8,
+      "level": "normal",
+      "note": "ULCV基幹航路の主要着岸港。現時点で特記事項なし。"
+    },
+    {
+      "name": "ロサンゼルス／ロングビーチ",
+      "name_en": "Los Angeles / Long Beach",
+      "lat": 33.7,
+      "lon": -118.2,
+      "level": "watch",
+      "note": "在庫/売上比率・PMI・NRF Global Port Tracker等のコンテナ需要先行指標を毎回確認する港湾。"
+    },
+    {
+      "name": "USガルフ（ヒューストン等）",
+      "name_en": "US Gulf",
+      "lat": 29.7,
+      "lon": -95.3,
+      "level": "normal",
+      "note": "穀物・原油輸出の主要積地。Single Voyage（USG→Rotterdam等）の基準港。"
+    }
+  ],
+  "level_legend": {
+    "normal": "平常",
+    "watch": "監視（先行指標として定期確認）",
+    "congested": "混雑（滞船発生中）"
+  }
+}

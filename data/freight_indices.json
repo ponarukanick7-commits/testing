@@ -1,0 +1,78 @@
+{
+  "updated": "2026-07-31",
+  "source": "Clarksons Shipping Intelligence Weekly #1734 (31-Jul-2026); Panamax Weekly Report 2026-07-27週 build_weekly_20260727.py",
+  "indices": [
+    {
+      "code": "BDI",
+      "name": "Baltic Dry Index（総合ドライ）",
+      "sector": "bulker",
+      "prev": 2743,
+      "curr": 2673,
+      "change_pct": -2.6,
+      "note": "Supramax軟化が主因。Cape/Panamaxはそろって底堅い"
+    },
+    {
+      "code": "BCI",
+      "name": "Baltic Capesize Index",
+      "sector": "bulker",
+      "prev": 4285,
+      "curr": 4167,
+      "change_pct": -2.8,
+      "note": "指数は小反落だがCape収益は+4%（約$35,000/day）と堅調"
+    },
+    {
+      "code": "BPI",
+      "name": "Baltic Panamax Index",
+      "sector": "bulker",
+      "prev": 2024,
+      "curr": 2040,
+      "change_pct": 0.8,
+      "note": "週央7/28に1,988ptで底入れ後、月末に反発。北大西洋トン逼迫が牽引"
+    },
+    {
+      "code": "BSI",
+      "name": "Baltic Supramax Index",
+      "sector": "bulker",
+      "prev": 1694,
+      "curr": 1610,
+      "change_pct": -5.0,
+      "note": "船型で明暗、Supramax/Handysizeが軟化"
+    },
+    {
+      "code": "BHSI",
+      "name": "Baltic Handysize Index",
+      "sector": "bulker",
+      "prev": 905,
+      "curr": 890,
+      "change_pct": -1.7,
+      "note": "Supramaxと同様に軟化"
+    },
+    {
+      "code": "SCFI",
+      "name": "上海コンテナ運賃指数",
+      "sector": "container",
+      "prev": null,
+      "curr": 3206,
+      "change_pct": 5.0,
+      "note": "SIW#1734ウィークリーハイライトで+5%と言及"
+    },
+    {
+      "code": "BDTI",
+      "name": "Baltic Dirty Tanker Index（原油）",
+      "sector": "tanker",
+      "prev": null,
+      "curr": null,
+      "change_pct": null,
+      "note": "データ準備中 — 次回SIW更新時に確定値を反映予定"
+    },
+    {
+      "code": "BCTI",
+      "name": "Baltic Clean Tanker Index（プロダクト）",
+      "sector": "tanker",
+      "prev": null,
+      "curr": null,
+      "change_pct": null,
+      "note": "データ準備中 — 次回SIW更新時に確定値を反映予定"
+    }
+  ]
+}

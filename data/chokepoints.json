@@ -1,0 +1,62 @@
+{
+  "updated": "2026-08-02",
+  "source": "Clarksons Shipping Intelligence Weekly #1734 (31-Jul-2026) + framework analysis",
+  "points": [
+    {
+      "id": "suez",
+      "name": "スエズ運河",
+      "name_en": "Suez Canal",
+      "lat": 30.5,
+      "lon": 32.3,
+      "status": "normal",
+      "note": "紅海迂回の本格的な巻き戻しはまだ限定的。コンテナは一部再開（Maersk・CMA CGM）だがバルカー・タンカーは慎重姿勢継続。",
+      "watch": "Suez Canal Authority Navigation Statistics"
+    },
+    {
+      "id": "bab-el-mandeb",
+      "name": "バブ・エル・マンデブ海峡（紅海南口）",
+      "name_en": "Bab-el-Mandeb / Red Sea",
+      "lat": 12.6,
+      "lon": 43.4,
+      "status": "elevated",
+      "note": "週次ハイライトでHouthi再燃を確認（SIW#1734）。Yanbu経由のVLCC迂回動きあり。喜望峰迂回継続中の船が大半。",
+      "watch": "Maersk Red Sea/Hormuz situation page（日次）、Kpler通航隻数"
+    },
+    {
+      "id": "hormuz",
+      "name": "ホルムズ海峡",
+      "name_en": "Strait of Hormuz",
+      "lat": 26.5,
+      "lon": 56.3,
+      "status": "elevated",
+      "note": "MEG（ペルシャ湾）積地の不安が週次ハイライトで言及。2026年3月には VLCC TD3C が過去最高$423,736/日を記録した経緯あり。War Risk Cover取消の実績（Gard・Skuld等）。",
+      "watch": "Windward Maritime Intelligence Daily、Kpler Strait of Hormuz transit counts、P&I Club war risk announcements"
+    },
+    {
+      "id": "panama",
+      "name": "パナマ運河",
+      "name_en": "Panama Canal",
+      "lat": 9.1,
+      "lon": -79.7,
+      "status": "watch",
+      "note": "現時点で通航制限なし。2026年後半にエルニーニョ再来予測があり、Gatún湖・Alhajuela湖の水位を月次監視中（2023-24年は待機35-40日・通航費100万ドル超の実績）。",
+      "watch": "Panama Canal Authority Water Levels（日次）、NOAA ENSO予報（月次）"
+    },
+    {
+      "id": "malacca",
+      "name": "マラッカ海峡",
+      "name_en": "Strait of Malacca",
+      "lat": 2.5,
+      "lon": 101.4,
+      "status": "normal",
+      "note": "現時点で構造的な混雑・閉鎖リスクの報告なし。アジア基幹航路（中国・日本・韓国向け）の最大ボトルネックとして常時監視対象。",
+      "watch": "MPA Singapore Port Statistics"
+    }
+  ],
+  "status_legend": {
+    "normal": "平常",
+    "watch": "監視（構造的リスクを注視中）",
+    "elevated": "注意（短期的な混乱・迂回が発生中）",
+    "severe": "深刻（航行不能・大規模迂回）"
+  }
+}
