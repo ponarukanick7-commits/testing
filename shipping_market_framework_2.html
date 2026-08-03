@@ -1196,6 +1196,8 @@
   .news-refresh-btn:hover { background: rgba(56,189,248,0.2); }
   .news-refresh-btn:disabled { opacity: 0.5; cursor: not-allowed; }
   .news-last-updated { font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--muted); }
+  .news-build-note { font-size: 10.5px; color: var(--muted); margin: -6px 0 10px; }
+  .news-build-note code { color: var(--accent); }
   .news-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
@@ -5156,11 +5158,12 @@
     <button class="news-filter-btn" data-filter="regulation">🌿 規制・環境</button>
     <button class="news-filter-btn" data-filter="japan">🇯🇵 日本関連</button>
     <span class="news-last-updated" id="news-last-updated"></span>
-    <button class="news-refresh-btn" id="news-refresh-btn" onclick="loadAllNews()">🔄 最新に更新</button>
+    <button class="news-refresh-btn" id="news-refresh-btn" onclick="loadAllNews()">🔄 再読み込み</button>
   </div>
+  <div class="news-build-note">日本語タイトル・要約は毎週の手動ビルド時に編集・確認したものです（自動翻訳ではありません）。データ: <code>data/news.json</code></div>
 
   <div class="news-grid" id="news-articles-grid">
-    <div class="news-loading">📡 タブを開いた際に自動取得します。「最新に更新」ボタンで手動取得も可能です。</div>
+    <div class="news-loading">📡 読み込み中...</div>
   </div>
 
   <div class="divider-label">主要ニュースソース一覧（直接リンク）</div>
@@ -5427,69 +5430,6 @@ btns.forEach(btn => {
 /* ═══════════════════════════════════
    NEWS RSS AGGREGATOR
 ═══════════════════════════════════ */
-const SHIPPING_FEEDS = [
-  { name: 'gCaptain',            url: 'https://gcaptain.com/feed/',                              emoji: '⚓', lang: 'en' },
-  { name: 'Hellenic Shipping',   url: 'https://www.hellenicshippingnews.com/feed/',              emoji: '🌊', lang: 'en' },
-  { name: 'Splash247',           url: 'https://splash247.com/feed/',                             emoji: '💧', lang: 'en' },
-  { name: 'Maritime Executive',  url: 'https://maritime-executive.com/rss.xml',                  emoji: '📋', lang: 'en' },
-  { name: 'ShipInsight',         url: 'https://shipinsight.com/feed/',                           emoji: '🔧', lang: 'en' },
-  { name: '日本海運ニュース',    url: 'https://news.google.com/rss/search?q=海運+バルカー+タンカー+コンテナ船&hl=ja&gl=JP&ceid=JP:ja', emoji: '🇯🇵', lang: 'ja' },
-  { name: '邦船3社ニュース',     url: 'https://news.google.com/rss/search?q=日本郵船+商船三井+川崎汽船+ONE+海運&hl=ja&gl=JP&ceid=JP:ja', emoji: '🇯🇵', lang: 'ja' },
-  { name: '日本造船ニュース',    url: 'https://news.google.com/rss/search?q=今治造船+JMU+名村造船+常石造船+新造船&hl=ja&gl=JP&ceid=JP:ja', emoji: '🇯🇵', lang: 'ja' },
-  { name: '日本港湾ニュース',    url: 'https://news.google.com/rss/search?q=港湾+コンテナ+海運+日本&hl=ja&gl=JP&ceid=JP:ja', emoji: '🇯🇵', lang: 'ja' },
-  { name: '船舶金融ニュース',    url: 'https://news.google.com/rss/search?q=船舶金融+船価+融資+リース+海運&hl=ja&gl=JP&ceid=JP:ja', emoji: '🇯🇵', lang: 'ja' },
-  { name: '日本タンカーニュース', url: 'https://news.google.com/rss/search?q=タンカー+原油+LNG+LPG+海運+日本&hl=ja&gl=JP&ceid=JP:ja', emoji: '🇯🇵', lang: 'ja' },
-  { name: '日本バルカーニュース', url: 'https://news.google.com/rss/search?q=バルカー+ドライバルク+鉄鉱石+石炭+穀物+海運&hl=ja&gl=JP&ceid=JP:ja', emoji: '🇯🇵', lang: 'ja' },
-  { name: '日本コンテナニュース', url: 'https://news.google.com/rss/search?q=コンテナ船+SCFI+港湾+物流+海運&hl=ja&gl=JP&ceid=JP:ja', emoji: '🇯🇵', lang: 'ja' },
-];
-
-const CAT_RULES = {
-  tanker: {
-    strong: ['vlcc','suezmax','aframax','lr2','lr1','mr tanker','product tanker','crude tanker','oil tanker','lng carrier','lpg carrier','refinery','oil flow','dirty tanker','clean tanker','strait of hormuz','hormuz','middle east gulf','war risk','p&i',
-             'タンカー','原油タンカー','プロダクトタンカー','vlcc','スエズマックス','アフラマックス','lng船','lpg船','精製','原油輸送'],
-    normal: ['tanker','crude','diesel','gasoline','naphtha','frontline','euronav','dht','hafnia','scorpio tankers','bdti','bcti','worldscale']
-  },
-  bulker: {
-    strong: ['dry bulk','bulker','bulk carrier','capesize','panamax','kamsarmax','supramax','ultramax','handysize','bdi','bpi','bci','bsi','iron ore','coal','grain','bauxite',
-             'バルカー','ドライバルク','ケープサイズ','パナマックス','カムサマックス','スープラマックス','鉄鉱石','石炭','穀物'],
-    normal: ['bulk','ore','wheat','soybean','corn','fertilizer','minor bulk']
-  },
-  container: {
-    strong: ['container ship','container shipping','liner','scfi','ccfi','wci','fbx','teu','feu','trans-pacific','asia-europe','maersk','msc','cma cgm','hapag-lloyd','zim','evergreen',
-             'コンテナ船','コンテナ運賃','定期船','ライナー','teu'],
-    normal: ['container','port congestion','blank sailing','freight rate']
-  },
-  finance: {
-    strong: ['ship finance','shipping finance','loan','credit facility','bond','refinancing','sale and purchase','secondhand','newbuilding price','vessel value','charter hire','lease',
-             '船舶金融','融資','船価','新造船','中古船','用船料','リース'],
-    normal: ['finance','bank','valuation','acquisition','orderbook','ipo','dividend']
-  },
-  regulation: {
-    strong: ['imo','cii','eexi','eu ets','fueleu','decarbonization','methanol','ammonia','carbon','emissions','ghg','green shipping',
-             '環境規制','脱炭素','排出','メタノール','アンモニア','ghg','燃料規制'],
-    normal: ['regulation','sanction','compliance','esg','scrubber','ship recycling','recycling','demolition','scrapping']
-  },
-};
-
-function categoryScores(title, desc) {
-  const t = (title + ' ' + (desc || '')).toLowerCase();
-  const scores = {};
-  for (const [cat, rule] of Object.entries(CAT_RULES)) {
-    scores[cat] = 0;
-    rule.strong.forEach(k => { if (t.includes(k.toLowerCase())) scores[cat] += 3; });
-    rule.normal.forEach(k => { if (t.includes(k.toLowerCase())) scores[cat] += 1; });
-  }
-  return scores;
-}
-
-function categorize(title, desc) {
-  const scores = categoryScores(title, desc);
-  const ranked = Object.entries(scores).sort((a,b) => b[1] - a[1]);
-  if (!ranked.length || ranked[0][1] <= 0) return 'general';
-  if (ranked[0][0] === 'tanker' && ranked[0][1] >= ranked[1][1]) return 'tanker';
-  return ranked[0][0];
-}
-
 function fmtDate(d) {
   return d.toLocaleDateString('ja-JP', { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
 }
@@ -5500,236 +5440,45 @@ const JAPAN_KW = ['japan','japanese','nyk','mol','k-line','k line','kawasaki kis
   '日本','邦船','日本郵船','商船三井','川崎汽船','今治造船','常石造船','名村造船','ジャパンマリンユナイテッド','jmu','横浜港','神戸港','東京港','大阪港','日本船主協会'];
 
 function isJapanRelated(article) {
-  if (article.isJapan || article.japanRelated) return true;
-  const t = (article.title + ' ' + article.snippet + ' ' + article.source).toLowerCase();
+  if (typeof article.japanRelated === 'boolean') return article.japanRelated;
+  if (article.isJapan) return true;
+  const t = (article.title + ' ' + (article.summary_ja || '') + ' ' + article.source).toLowerCase();
   return JAPAN_KW.some(k => t.includes(k.toLowerCase()));
-}
-
-function stripHtml(v) {
-  return (v || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/\s+/g, ' ').trim();
-}
-
-function stripGoogleSource(title) {
-  return (title || '').replace(/\s+-\s+[^-]{2,80}$/,'').trim();
 }
 
 function escapeHtml(v) {
   return String(v || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 }
 
-const NEWS_TERM_JA = [
-  [/VLCC/gi,'VLCC'], [/Suezmax/gi,'スエズマックス'], [/Aframax/gi,'アフラマックス'], [/product tanker/gi,'プロダクトタンカー'],
-  [/crude tanker/gi,'原油タンカー'], [/tanker/gi,'タンカー'], [/dry bulk/gi,'ドライバルク'], [/bulker/gi,'バルカー'],
-  [/capesize/gi,'ケープサイズ'], [/panamax/gi,'パナマックス'], [/kamsarmax/gi,'カムサマックス'], [/supramax/gi,'スープラマックス'],
-  [/container shipping/gi,'コンテナ海運'], [/container ship/gi,'コンテナ船'], [/liner/gi,'定期船社'],
-  [/newbuilding/gi,'新造船'], [/secondhand/gi,'中古船'], [/orderbook/gi,'発注残'], [/charter/gi,'用船'],
-  [/freight rates?/gi,'運賃'], [/fleet/gi,'船隊'], [/port/gi,'港湾'], [/shipping/gi,'海運'], [/shipowners?/gi,'船主'],
-  [/decarboni[sz]ation/gi,'脱炭素'], [/emissions?/gi,'排出'], [/sanctions?/gi,'制裁'], [/refinery/gi,'製油所'],
-  [/oil/gi,'原油'], [/coal/gi,'石炭'], [/grain/gi,'穀物'], [/iron ore/gi,'鉄鉱石']
-];
-
-const NEWS_TITLE_PATTERNS = [
-  {
-    re: /US and Iran Closing in on Memorandum to End War/i,
-    title: '米国とイラン、戦争終結に向けた覚書で合意に近づく',
-    summary: '米国とイランが湾岸戦争終結に向けた覚書で合意に近づいているとの報道。中東リスク、保険料、タンカー航路への波及を確認する材料。'
-  },
-  {
-    re: /Ship recycling.?s ambition problem/i,
-    title: '船舶リサイクル業界、野心的目標と現実のギャップが課題に',
-    summary: '船舶解撤モデルの維持と高い環境目標の両立が難しく、解撤能力・規制対応・老齢船処理の実効性が論点になっている。'
-  },
-  {
-    re: /Japanese owners cash in as Aframax prices hit record highs/i,
-    title: 'アフラマックス船価が過去最高圏、日本船主が売却益を確保',
-    summary: '近代的なアフラマックスの資産価値が歴史的高水準となり、日本船主の売船判断が注目される。タンカー船価と中古船需給の強さを示す記事。'
-  },
-  {
-    re: /Matson.?s Fleet Expansion Moves Into Full Production/i,
-    title: 'Matsonの船隊拡張計画、Hanwha Philly造船所で本格建造へ',
-    summary: 'MatsonのAloha Class更新計画がHanwha Philly Shipyardで本格生産段階に入った。米国籍船・造船能力・コンテナ船隊更新の観点で確認したいニュース。'
-  },
-  {
-    re: /Crowley Confirms US-Flagged CS Anthem Safely Transited Strait of Hormuz/i,
-    title: 'Crowley、米国籍CS Anthemのホルムズ海峡安全通航を確認',
-    summary: 'Crowleyが米国籍船CS Anthemのホルムズ海峡通航を確認。中東航行リスク、保険、船主の迂回判断を読むための地政学ニュース。'
-  }
-];
-
-const NEWS_SUBJECTS = [
-  [/us and iran/i, '米国とイラン'],
-  [/ship recycling/i, '船舶リサイクル業界'],
-  [/japanese owners?/i, '日本船主'],
-  [/aframax/i, 'アフラマックス市場'],
-  [/vlcc/i, 'VLCC市場'],
-  [/suezmax/i, 'スエズマックス市場'],
-  [/matson/i, 'Matson'],
-  [/crowley/i, 'Crowley'],
-  [/hanwha philly/i, 'Hanwha Philly造船所'],
-  [/strait of hormuz|hormuz/i, 'ホルムズ海峡'],
-  [/shipowners?/i, '船主'],
-  [/container/i, 'コンテナ船市場'],
-  [/dry bulk|bulker/i, 'ドライバルク市場'],
-  [/tanker/i, 'タンカー市場'],
-  [/newbuilding/i, '新造船市場'],
-  [/secondhand/i, '中古船市場']
-];
-
-const NEWS_ACTIONS = [
-  [/closing in on .*memorandum.*end war/i, '戦争終結に向けた覚書で合意に近づく'],
-  [/prices? hit record highs?|hit record highs?/i, '価格が過去最高圏に上昇'],
-  [/cash in/i, '売却益を確保'],
-  [/moves? into full production/i, '本格生産段階へ移行'],
-  [/confirms?.*safely transited/i, '安全通航を確認'],
-  [/ambition problem/i, '目標と実行力のギャップが課題に'],
-  [/rates? jump|rates? surge|soar/i, '運賃が急伸'],
-  [/rates? fall|rates? slide|weaken/i, '運賃が軟化'],
-  [/orders?|orderbook/i, '発注・船腹供給が焦点に'],
-  [/sanctions?|war risk|iran|russia/i, '制裁・戦争リスクが焦点に'],
-  [/fleet expansion/i, '船隊拡張が進展'],
-  [/shipyard|newbuilding/i, '造船・新造船の動きが進展']
-];
-
-function matchNewsPattern(article) {
-  const raw = stripGoogleSource(stripHtml(article.title));
-  return NEWS_TITLE_PATTERNS.find(p => p.re.test(raw));
-}
-
-function toJapaneseShippingText(text) {
-  let out = stripGoogleSource(stripHtml(text));
-  NEWS_TERM_JA.forEach(([re, ja]) => { out = out.replace(re, ja); });
-  [
-    [/record highs?/gi, '過去最高圏'],
-    [/prices?/gi, '価格'],
-    [/rates?/gi, '運賃'],
-    [/cash in/gi, '売却益を確保'],
-    [/confirms?/gi, '確認'],
-    [/safely transited/gi, '安全に通航'],
-    [/moves? into full production/gi, '本格生産段階へ移行'],
-    [/closing in on/gi, '合意に近づく'],
-    [/memorandum/gi, '覚書'],
-    [/end war/gi, '戦争終結'],
-    [/ambition problem/gi, '目標と現実のギャップ'],
-    [/owners?/gi, '船主'],
-    [/shipyard/gi, '造船所'],
-    [/recycling/gi, 'リサイクル']
-  ].forEach(([re, ja]) => { out = out.replace(re, ja); });
-  return out;
-}
-
-function newsJapaneseTitle(article) {
-  const raw = stripGoogleSource(stripHtml(article.title));
-  if (article.isJapan) return raw;
-  const matched = matchNewsPattern(article);
-  if (matched) return matched.title;
-  const subject = NEWS_SUBJECTS.find(([re]) => re.test(raw))?.[1];
-  const action = NEWS_ACTIONS.find(([re]) => re.test(raw))?.[1];
-  if (subject && action) return `${subject}、${action}`;
-  if (action) return `${CAT_LABELS[article.category] || '海事'}、${action}`;
-  const converted = toJapaneseShippingText(raw);
-  return converted !== raw ? converted : `${CAT_LABELS[article.category] || '海事'}ニュース`;
-}
-
-function newsJapaneseSnippet(article) {
-  const raw = stripHtml(article.snippet || article.title);
-  if (article.isJapan) return stripGoogleSource(raw).slice(0, 190);
-  const matched = matchNewsPattern(article);
-  if (matched?.summary) return matched.summary;
-  const prefix = {
-    tanker: 'タンカー市況',
-    bulker: 'バルカー市況',
-    container: 'コンテナ市況',
-    finance: '船舶金融・船価',
-    regulation: '規制・環境',
-    general: '総合海事'
-  }[article.category] || '総合海事';
-  const title = newsJapaneseTitle(article);
-  const nums = (raw.match(/\$?\d[\d,.]*(?:\s?(?:%|m|bn|billion|million|k|M|bpd|TEU|DWT|隻))?/gi) || []).slice(0, 3);
-  const data = nums.length ? `主な数値: ${nums.join(' / ')}。` : '';
-  const impact = {
-    tanker: '原油・精製品フロー、保険料、船腹需給への波及を確認。',
-    bulker: '鉄鉱石・石炭・穀物の荷動き、トンマイル、船腹需給への波及を確認。',
-    container: '船隊投入、港湾混雑、運賃指数への影響を確認。',
-    finance: '中古船価・新造船価・用船料・銀行与信への影響を確認。',
-    regulation: '船主コスト、燃料選択、投資判断への影響を確認。',
-    general: '海運市況に波及する地政学・企業動向として確認。'
-  }[article.category] || '海運市況への影響を確認。';
-  return `${prefix}: ${title}。${data}${impact}`.slice(0, 190);
-}
-
-async function fetchFeed(feed) {
-  const PROXIES = [
-    u => `https://corsproxy.io/?${encodeURIComponent(u)}`,
-    u => `https://api.allorigins.win/raw?url=${encodeURIComponent(u)}`,
-    u => `https://api.codetabs.com/v1/proxy?quest=${encodeURIComponent(u)}`,
-  ];
-  for (const proxy of PROXIES) {
-    try {
-      const ctrl = new AbortController();
-      const tid  = setTimeout(() => ctrl.abort(), 12000);
-      const res  = await fetch(proxy(feed.url), { signal: ctrl.signal });
-      clearTimeout(tid);
-      if (!res.ok) continue;
-      const text = await res.text();
-      if (!text || text.startsWith('<!')) continue;
-      const xml  = new DOMParser().parseFromString(text, 'text/xml');
-      const items = Array.from(xml.querySelectorAll('item'));
-      if (!items.length) continue;
-      return items.slice(0, 10).map(it => {
-        const get = tag => it.querySelector(tag)?.textContent?.trim() || '';
-        const title = stripHtml(get('title')), desc = stripHtml(get('description'));
-        let link = get('link');
-        if (!link) link = it.querySelector('link')?.nextSibling?.textContent?.trim() || '';
-        const sourceEl = it.querySelector('source');
-        const displaySource = (feed.lang === 'ja' && sourceEl)
-          ? stripHtml(sourceEl.textContent.trim())
-          : feed.name;
-        const category = categorize(title, desc);
-        const article = {
-          title, link,
-          pubDate:  new Date(get('pubDate') || Date.now()),
-          source:   displaySource,
-          emoji:    feed.emoji,
-          snippet:  desc.slice(0, 220),
-          category,
-          isJapan:  feed.lang === 'ja',
-          japanRelated: false,
-        };
-        article.japanRelated = isJapanRelated(article);
-        return article;
-      });
-    } catch { continue; }
-  }
-  return [];
-}
-
 async function loadAllNews() {
   const grid = document.getElementById('news-articles-grid');
   const btn  = document.getElementById('news-refresh-btn');
-  grid.innerHTML = '<div class="news-loading">📡 ニュースを取得中... (5〜10秒かかります)</div>';
+  grid.innerHTML = '<div class="news-loading">📡 読み込み中...</div>';
   if (btn) btn.disabled = true;
 
-  const results = await Promise.all(SHIPPING_FEEDS.map(fetchFeed));
-  const seen = new Set();
-  const all = results.flat()
-    .filter(a => {
-      const key = (a.link || a.title || '').toLowerCase();
-      if (!key || seen.has(key)) return false;
-      seen.add(key);
-      return true;
-    })
+  let data;
+  try {
+    const res = await fetch('data/news.json' + '?t=' + Date.now());
+    data = await res.json();
+  } catch (e) {
+    grid.innerHTML = '<div class="news-loading" style="color:var(--supply)">⚠️ data/news.json の読み込みに失敗しました。<br><br>下記の直接リンクよりご確認ください。</div>';
+    if (btn) btn.disabled = false;
+    return;
+  }
+
+  const all = (data.articles || []).map(a => ({ ...a, pubDate: new Date(a.pubDate) }))
     .sort((a, b) => b.pubDate - a.pubDate);
   window._allNews = all;
 
   const ts = document.getElementById('news-last-updated');
-  if (ts) ts.textContent = '更新: ' + new Date().toLocaleTimeString('ja-JP');
+  if (ts) ts.textContent = 'データ更新: ' + (data.updated || '不明');
   if (btn) btn.disabled = false;
 
   if (all.length === 0) {
-    grid.innerHTML = '<div class="news-loading" style="color:var(--supply)">⚠️ ニュースを取得できませんでした。ネットワーク接続またはCORSブロックを確認してください。<br><br>下記の直接リンクよりご確認ください。</div>';
+    grid.innerHTML = '<div class="news-loading" style="color:var(--supply)">⚠️ 記事がありません。</div>';
     return;
   }
-  renderNews(all, 'all');
+  renderNews(all, document.querySelector('.news-filter-btn.nf-active')?.dataset.filter || 'all');
 
   document.querySelectorAll('.news-filter-btn').forEach(fb => {
     fb.addEventListener('click', () => {
@@ -5750,20 +5499,17 @@ function renderNews(articles, filter) {
     return;
   }
   grid.innerHTML = list.map(a => {
-    const jaTitle = newsJapaneseTitle(a);
-    const jaSnippet = newsJapaneseSnippet(a);
-    const original = stripGoogleSource(stripHtml(a.title));
-    const showOriginal = original && original !== jaTitle;
+    const jaTitle = a.title_ja || a.title;
+    const showOriginal = a.title && a.title !== jaTitle;
     return `
     <a class="news-card" href="${escapeHtml(a.link)}" target="_blank" rel="noopener noreferrer">
       <div class="news-card-top">
         <span class="news-source-badge">${a.emoji} ${escapeHtml(a.source)}</span>
         <span class="news-cat-tag ${a.category}">${CAT_LABELS[a.category]}</span>
       </div>
-      <div class="news-translation-note">日本語要約（自動）</div>
       <div class="news-title">${escapeHtml(jaTitle)}</div>
-      <div class="news-snippet">${escapeHtml(jaSnippet)}…</div>
-      ${showOriginal ? `<div class="news-original-title">原題: ${escapeHtml(original)}</div>` : ''}
+      <div class="news-snippet">${escapeHtml(a.summary_ja || '')}</div>
+      ${showOriginal ? `<div class="news-original-title">原題: ${escapeHtml(a.title)}</div>` : ''}
       <div class="news-date">${fmtDate(a.pubDate)}${isJapanRelated(a) ? ' · 日本関連' : ''}</div>
     </a>`;
   }).join('');
