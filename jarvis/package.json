@@ -1,0 +1,14 @@
+{
+  "name": "jarvis",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "声で指示すると、Claudeの仮想チーム（PM・調査・作成・レビュー）が分担して答える音声アシスタント",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.21.0"
+  }
+}

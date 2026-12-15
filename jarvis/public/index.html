@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ジャービス</title>
+<style>
+  :root {
+    --bg: #05080f;
+    --panel: #0c1322;
+    --border: #1b2a44;
+    --text: #e2e8f0;
+    --muted: #7b8ba5;
+    --accent: #38bdf8;
+    --accent-dim: rgba(56,189,248,0.15);
+    --ok: #34d399;
+    --warn: #fbbf24;
+    --err: #fb7185;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: radial-gradient(ellipse at top, #0b1628 0%, var(--bg) 60%);
+    color: var(--text);
+    font-family: 'Meiryo', 'Hiragino Sans', 'Noto Sans JP', sans-serif;
+    font-size: 15px; line-height: 1.7; min-height: 100vh;
+  }
+  main { max-width: 1100px; margin: 0 auto; padding: 24px 20px 40px; display: grid; grid-template-columns: 1fr 360px; gap: 20px; }
+  @media (max-width: 860px) { main { grid-template-columns: 1fr; } }
+  h1 { grid-column: 1 / -1; font-size: 20px; letter-spacing: .2em; color: var(--accent); font-weight: 500; }
+  h1 small { color: var(--muted); letter-spacing: 0; font-size: 13px; margin-left: 12px; }
+  h2 { font-size: 13px; color: var(--muted); font-weight: 500; letter-spacing: .1em; margin-bottom: 10px; }
+
+  .panel { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 18px; }
+
+  /* 中央のコア */
+  .core { display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 26px 18px; }
+  .orb {
+    width: 150px; height: 150px; border-radius: 50%; border: 2px solid var(--accent);
+    box-shadow: 0 0 24px var(--accent-dim), inset 0 0 30px var(--accent-dim);
+    display: grid; place-items: center; cursor: pointer; position: relative;
+    transition: transform .2s; background: none; color: var(--accent); font: inherit;
+  }
+  .orb:focus-visible { outline: 2px solid var(--text); outline-offset: 4px; }
+  .orb::before {
+    content: ""; position: absolute; inset: 14px; border-radius: 50%;
+    border: 1px dashed rgba(56,189,248,.5); animation: spin 18s linear infinite;
+  }
+  .orb span { font-size: 13px; letter-spacing: .15em; }
+  .orb.listening { border-color: var(--ok); color: var(--ok); box-shadow: 0 0 40px rgba(52,211,153,.35); transform: scale(1.04); }
+  .orb.listening::before { border-color: rgba(52,211,153,.6); animation-duration: 4s; }
+  .orb.thinking { border-color: var(--warn); color: var(--warn); box-shadow: 0 0 40px rgba(251,191,36,.3); }
+  .orb.thinking::before { border-color: rgba(251,191,36,.6); animation-duration: 1.5s; }
+  .orb.speaking { animation: pulse 1.2s ease-in-out infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes pulse { 50% { box-shadow: 0 0 60px rgba(56,189,248,.55); } }
+
+  .status { color: var(--muted); font-size: 14px; min-height: 1.7em; text-align: center; }
+  .interim { color: var(--text); font-size: 16px; min-height: 1.7em; text-align: center; }
+
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+  button.btn, label.toggle {
+    background: transparent; color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 6px 12px; font: inherit; font-size: 13px; cursor: pointer;
+    display: inline-flex; align-items: center; gap: 6px;
+  }
+  button.btn:hover, label.toggle:hover { border-color: var(--accent); }
+  form.typebox { display: flex; gap: 8px; width: 100%; }
+  form.typebox input {
+    flex: 1; background: #070c17; border: 1px solid var(--border); border-radius: 8px;
+    color: var(--text); padding: 8px 12px; font: inherit;
+  }
+
+  .log { display: flex; flex-direction: column; gap: 12px; margin-top: 18px; }
+  .msg { padding: 10px 14px; border-radius: 10px; border: 1px solid var(--border); white-space: pre-wrap; word-break: break-word; }
+  .msg.user { align-self: flex-end; background: #0f1d33; max-width: 85%; }
+  .msg.jarvis { background: #0a1426; border-color: rgba(56,189,248,.35); }
+  .msg.err { border-color: var(--err); color: var(--err); }
+  .msg .who { font-size: 12px; color: var(--muted); display: block; margin-bottom: 2px; }
+  details.detail { margin-top: 8px; }
+  details.detail summary { cursor: pointer; color: var(--accent); font-size: 13px; }
+  details.detail div { margin-top: 6px; font-size: 14px; color: #cbd5e1; }
+
+  /* チームの動き */
+  .team { display: flex; flex-direction: column; gap: 10px; max-height: 80vh; overflow-y: auto; }
+  .card { border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; font-size: 13px; }
+  .card .head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+  .badge { font-size: 12px; padding: 1px 8px; border-radius: 999px; border: 1px solid currentColor; }
+  .badge.planner { color: #a78bfa; } .badge.researcher { color: #22d3ee; }
+  .badge.creator { color: #f59e0b; } .badge.reviewer { color: #fb7185; }
+  .card .state { font-size: 12px; color: var(--muted); }
+  .card .state.run::before { content: "● "; color: var(--warn); }
+  .card .state.done::before { content: "✓ "; color: var(--ok); }
+  .card .state.fail::before { content: "× "; color: var(--err); }
+  .card .task { color: var(--muted); white-space: pre-wrap; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .card details summary { cursor: pointer; color: var(--accent); font-size: 12px; margin-top: 4px; }
+  .card details div { white-space: pre-wrap; margin-top: 4px; color: #cbd5e1; }
+  .empty { color: var(--muted); font-size: 13px; }
+  .warn-box { border: 1px solid var(--warn); color: var(--warn); border-radius: 8px; padding: 8px 12px; font-size: 13px; display: none; }
+</style>
+</head>
+<body>
+<main>
+  <h1>J.A.R.V.I.S. <small>声で話しかけると、AIチームが分担して答えます</small></h1>
+
+  <section>
+    <div class="panel core">
+      <div class="warn-box" id="noSpeech">このブラウザは音声認識に対応していません。Chrome か Edge で開くか、下の入力欄に文字で指示してください。</div>
+      <button class="orb" id="orb" aria-label="話しかける"><span id="orbLabel">TAP</span></button>
+      <div class="status" id="status">マイクのボタンを押して話しかけてください</div>
+      <div class="interim" id="interim"></div>
+      <div class="controls">
+        <label class="toggle"><input type="checkbox" id="wakeMode"> 「ジャービス」で呼び出し（常時待受）</label>
+        <label class="toggle"><input type="checkbox" id="speakOn" checked> 読み上げ</label>
+        <button class="btn" id="stopBtn">読み上げ停止</button>
+        <button class="btn" id="resetBtn">会話をリセット</button>
+      </div>
+      <form class="typebox" id="typebox">
+        <input id="typed" placeholder="文字で指示することもできます" autocomplete="off">
+        <button class="btn" type="submit">送信</button>
+      </form>
+    </div>
+    <div class="log" id="log"></div>
+  </section>
+
+  <aside class="panel">
+    <h2>チームの動き</h2>
+    <div class="team" id="team"><p class="empty">ジャービスが仕事を振ると、ここに表示されます</p></div>
+  </aside>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const orb = $("orb"), orbLabel = $("orbLabel"), statusEl = $("status"), interimEl = $("interim");
+const WAKE = /(ジャー?ヴィ?ビ?ス|じゃーびす|jarvis)/i;
+
+let state = "idle";          // idle | listening | thinking | speaking
+let busy = false;            // 応答待ち中
+let wakeArmed = false;       // 常時待受で「ジャービス」と呼ばれた直後
+let recognition = null;
+let recognizing = false;
+let lastSpeechAt = 0;
+
+function setState(next, message) {
+  state = next;
+  orb.className = "orb" + (next === "idle" ? "" : " " + next);
+  orbLabel.textContent = { idle: "TAP", listening: "LISTENING", thinking: "THINKING", speaking: "SPEAKING" }[next];
+  if (message !== undefined) statusEl.textContent = message;
+}
+
+// ── 音声認識 ─────────────────────────────────────────
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+if (!SR) {
+  $("noSpeech").style.display = "block";
+  $("wakeMode").disabled = true;
+} else {
+  recognition = new SR();
+  recognition.lang = "ja-JP";
+  recognition.interimResults = true;
+  recognition.maxAlternatives = 1;
+
+  recognition.onstart = () => { recognizing = true; };
+  recognition.onresult = (e) => {
+    let finalText = "", interim = "";
+    for (let i = e.resultIndex; i < e.results.length; i++) {
+      const t = e.results[i][0].transcript;
+      if (e.results[i].isFinal) finalText += t; else interim += t;
+    }
+    interimEl.textContent = interim || finalText;
+    if (finalText) handleHeard(finalText.trim());
+  };
+  recognition.onerror = (e) => {
+    if (e.error === "not-allowed" || e.error === "service-not-allowed") {
+      $("wakeMode").checked = false;
+      setState("idle", "マイクの使用が許可されていません。アドレスバーのマイク設定を確認してください。");
+    } else if (e.error !== "no-speech" && e.error !== "aborted") {
+      statusEl.textContent = "音声認識エラー: " + e.error;
+    }
+  };
+  recognition.onend = () => {
+    recognizing = false;
+    // 常時待受モードなら、考え中・読み上げ中以外は聞き直す
+    if ($("wakeMode").checked && !busy && state !== "speaking") {
+      setTimeout(startListening, 250);
+    } else if (state === "listening") {
+      setState("idle", "マイクのボタンを押して話しかけてください");
+    }
+  };
+}
+
+function startListening() {
+  if (!recognition || recognizing || busy) return;
+  recognition.continuous = $("wakeMode").checked;
+  try {
+    recognition.start();
+    setState("listening", $("wakeMode").checked
+      ? (wakeArmed ? "はい、どうぞ" : "待受中…「ジャービス、○○して」と話しかけてください")
+      : "聞いています…");
+  } catch (_) { /* 既に開始中 */ }
+}
+function stopListening() {
+  if (recognition && recognizing) recognition.abort();
+}
+
+function handleHeard(text) {
+  lastSpeechAt = Date.now();
+  if (!$("wakeMode").checked) {
+    stopListening();
+    ask(text);
+    return;
+  }
+  // 常時待受: 「ジャービス」と呼ばれたら、その後ろ（または次の発話）を指示として扱う
+  const m = text.match(WAKE);
+  if (m) {
+    const command = text.slice(m.index + m[0].length).replace(/^[、。,\s]+/, "").trim();
+    if (command.length >= 2) { stopListening(); ask(command); }
+    else { wakeArmed = true; speak("はい", { quick: true }); statusEl.textContent = "はい、どうぞ"; }
+  } else if (wakeArmed) {
+    wakeArmed = false;
+    stopListening();
+    ask(text);
+  }
+}
+
+orb.addEventListener("click", () => {
+  if (busy) return;
+  if (state === "speaking") { stopSpeaking(); return; }
+  if (state === "listening") { $("wakeMode").checked = false; stopListening(); setState("idle", "停止しました"); return; }
+  if (!recognition) { $("typed").focus(); return; }
+  startListening();
+});
+$("wakeMode").addEventListener("change", (e) => {
+  wakeArmed = false;
+  stopListening();
+  if (e.target.checked) setTimeout(startListening, 300);
+  else setState("idle", "マイクのボタンを押して話しかけてください");
+});
+// スペースキー長押しでも話せる（入力欄にいないとき）
+document.addEventListener("keydown", (e) => {
+  if (e.code === "Space" && document.activeElement.tagName !== "INPUT" && !e.repeat && !busy && state === "idle") {
+    e.preventDefault(); startListening();
+  }
+});
+
+// ── 読み上げ ─────────────────────────────────────────
+let jaVoice = null;
+function pickVoice() {
+  const voices = speechSynthesis.getVoices().filter((v) => v.lang && v.lang.startsWith("ja"));
+  // 自然な声を優先（Google / Microsoft のオンライン音声など）
+  jaVoice = voices.find((v) => /Google|Natural|Online|Nanami|Keita|Kyoko|Otoya/i.test(v.name)) || voices[0] || null;
+}
+if ("speechSynthesis" in window) {
+  pickVoice();
+  speechSynthesis.onvoiceschanged = pickVoice;
+}
+
+function speak(text, { quick = false } = {}) {
+  return new Promise((resolve) => {
+    if (!("speechSynthesis" in window) || !$("speakOn").checked || !text) return resolve();
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "ja-JP";
+    if (jaVoice) u.voice = jaVoice;
+    u.rate = 1.05;
+    u.pitch = 0.95;
+    const wasWake = $("wakeMode").checked;
+    if (!quick) { stopListening(); setState("speaking", "話しています…（ボタンで停止）"); }
+    u.onend = u.onerror = () => {
+      if (!quick) {
+        setState("idle", "マイクのボタンを押して話しかけてください");
+        if (wasWake && $("wakeMode").checked) setTimeout(startListening, 300);
+      }
+      resolve();
+    };
+    speechSynthesis.speak(u);
+  });
+}
+function stopSpeaking() {
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+}
+$("stopBtn").addEventListener("click", stopSpeaking);
+
+// ── 画面の記録 ─────────────────────────────────────────
+function addMsg(kind, text, detail) {
+  const div = document.createElement("div");
+  div.className = "msg " + kind;
+  const who = document.createElement("span");
+  who.className = "who";
+  who.textContent = kind === "user" ? "あなた" : kind === "err" ? "エラー" : "ジャービス";
+  div.append(who, document.createTextNode(text));
+  if (detail) {
+    const d = document.createElement("details");
+    d.className = "detail"; d.open = true;
+    const s = document.createElement("summary"); s.textContent = "詳細";
+    const body = document.createElement("div"); body.textContent = detail;
+    d.append(s, body); div.append(d);
+  }
+  $("log").append(div);
+  div.scrollIntoView({ behavior: "smooth", block: "nearest" });
+}
+
+const cards = {};
+function teamEvent(ev) {
+  const team = $("team");
+  team.querySelector(".empty")?.remove();
+  if (ev.type === "member_start") {
+    const card = document.createElement("div");
+    card.className = "card";
+    card.innerHTML = `<div class="head"><span class="badge ${ev.role}"></span><span class="state run">作業中</span></div><div class="task"></div>`;
+    card.querySelector(".badge").textContent = ev.label;
+    card.querySelector(".task").textContent = ev.task;
+    team.prepend(card);
+    cards[ev.id] = card;
+  } else {
+    const card = cards[ev.id];
+    if (!card) return;
+    const st = card.querySelector(".state");
+    st.className = "state " + (ev.type === "member_done" ? "done" : "fail");
+    st.textContent = ev.type === "member_done" ? "完了" : "失敗";
+    const d = document.createElement("details");
+    const s = document.createElement("summary"); s.textContent = "結果を見る";
+    const body = document.createElement("div"); body.textContent = ev.result || ev.error;
+    d.append(s, body); card.append(d);
+  }
+}
+
+// ── サーバーへ問い合わせ ─────────────────────────────────
+async function ask(text) {
+  if (busy || !text) return;
+  busy = true;
+  interimEl.textContent = "";
+  addMsg("user", text);
+  setState("thinking", "考えています…");
+  let working = 0;
+
+  try {
+    const res = await fetch("/api/ask", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ text }),
+    });
+    if (!res.ok || !res.body) throw new Error("サーバーに接続できませんでした（" + res.status + "）");
+
+    const reader = res.body.getReader();
+    const decoder = new TextDecoder();
+    let buf = "", final = null;
+    for (;;) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      buf += decoder.decode(value, { stream: true });
+      let nl;
+      while ((nl = buf.indexOf("\n")) >= 0) {
+        const line = buf.slice(0, nl).trim();
+        buf = buf.slice(nl + 1);
+        if (!line) continue;
+        const ev = JSON.parse(line);
+        if (ev.type.startsWith("member_")) {
+          teamEvent(ev);
+          working += ev.type === "member_start" ? 1 : -1;
+          statusEl.textContent = working > 0 ? `チームが作業中…（${working}人）` : "まとめています…";
+        } else if (ev.type === "final") {
+          final = ev;
+        } else if (ev.type === "error") {
+          throw new Error(ev.error);
+        }
+      }
+    }
+    if (!final) throw new Error("返答を受け取れませんでした");
+    busy = false;
+    addMsg("jarvis", final.speech, final.detail);
+    await speak(final.speech);
+    if (state !== "speaking") setState("idle", "マイクのボタンを押して話しかけてください");
+  } catch (err) {
+    busy = false;
+    addMsg("err", err.message);
+    setState("idle", "エラーが起きました");
+    if ($("wakeMode").checked) setTimeout(startListening, 500);
+  }
+}
+
+$("typebox").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const v = $("typed").value.trim();
+  if (!v) return;
+  $("typed").value = "";
+  ask(v);
+});
+$("resetBtn").addEventListener("click", async () => {
+  await fetch("/api/reset", { method: "POST" });
+  $("log").innerHTML = "";
+  $("team").innerHTML = '<p class="empty">ジャービスが仕事を振ると、ここに表示されます</p>';
+  statusEl.textContent = "会話をリセットしました";
+});
+</script>
+</body>
+</html>
