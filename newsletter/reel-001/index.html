@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>海運ウィークリー #1 リール</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@600;900&family=IBM+Plex+Mono:wght@400;600&display=block" rel="stylesheet">
+<style>
+  :root {
+    --bg: #070b14; --ink: #e8edf5; --muted: #7f8ba3; --line: rgba(232,237,245,.12);
+    --amber: #f2a93b; --cyan: #3cc7e0; --red: #ff6b6b; --green: #4fd1a5;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--bg); }
+  body { font-family: 'Noto Sans JP', sans-serif; color: var(--ink); }
+
+  /* 背景：緯度経度の細い格子 */
+  .grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(var(--line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size: 120px 120px; opacity: .35;
+  }
+  .vignette { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 40%, transparent 30%, rgba(0,0,0,.75) 100%); }
+
+  /* 常に出ているヘッダーとフッター */
+  .masthead { position: absolute; top: 110px; left: 90px; right: 90px; display: flex; justify-content: space-between; align-items: baseline; font-family: 'IBM Plex Mono', monospace; font-size: 30px; color: var(--muted); letter-spacing: .08em; }
+  .masthead b { color: var(--ink); font-weight: 600; }
+  .progress { position: absolute; top: 170px; left: 90px; right: 90px; height: 4px; background: var(--line); }
+  .progress i { display: block; height: 100%; width: 0; background: var(--ink); }
+  .foot { position: absolute; top: 196px; left: 90px; right: 90px; font-size: 26px; color: var(--muted); line-height: 1.6; }
+
+  .scene { position: absolute; left: 90px; right: 90px; top: 300px; bottom: 300px; display: flex; flex-direction: column; justify-content: center; }
+  [data-in] { opacity: 0; will-change: opacity, transform; }
+
+  .kicker { font-family: 'IBM Plex Mono', monospace; font-size: 34px; letter-spacing: .12em; margin-bottom: 36px; }
+  .kicker.amber { color: var(--amber); } .kicker.cyan { color: var(--cyan); } .kicker.muted { color: var(--muted); }
+  .headline { font-family: 'Noto Serif JP', serif; font-weight: 900; font-size: 84px; line-height: 1.35; letter-spacing: .01em; }
+  .headline em { font-style: normal; color: var(--amber); }
+  .headline.cyan em { color: var(--cyan); }
+  .sub { font-size: 44px; line-height: 1.65; color: #c7cfdc; margin-top: 40px; font-weight: 500; }
+  .sub strong { color: var(--ink); font-weight: 700; }
+
+  .big { font-family: 'IBM Plex Mono', monospace; font-weight: 600; font-size: 136px; white-space: nowrap; line-height: 1; letter-spacing: -.02em; }
+  .big small { font-size: 52px; margin-left: 14px; color: var(--muted); }
+  .label { font-size: 40px; color: var(--muted); margin-top: 18px; }
+  .src { font-size: 26px; color: var(--muted); margin-top: 48px; font-family: 'IBM Plex Mono', monospace; }
+
+  /* 横棒グラフ */
+  .bars { margin-top: 50px; display: flex; flex-direction: column; gap: 38px; }
+  .bar .name { display: flex; justify-content: space-between; font-size: 38px; margin-bottom: 14px; }
+  .bar .name span:last-child { font-family: 'IBM Plex Mono', monospace; font-weight: 600; }
+  .bar .track { height: 44px; background: rgba(255,255,255,.06); }
+  .bar .fill { height: 100%; width: 0; }
+
+  .rule { width: 140px; height: 6px; background: var(--amber); margin: 0 0 44px; }
+  .rule.cyan { background: var(--cyan); }
+  .quote { font-family: 'Noto Serif JP', serif; font-weight: 600; font-size: 70px; line-height: 1.55; }
+  .quote em { font-style: normal; border-bottom: 6px solid var(--amber); }
+  .cta { font-family: 'Noto Serif JP', serif; font-weight: 900; font-size: 88px; line-height: 1.4; }
+  .handle { font-family: 'IBM Plex Mono', monospace; font-size: 48px; color: var(--cyan); margin-top: 40px; }
+</style>
+</head>
+<body>
+<div class="grid"></div>
+<div class="vignette"></div>
+
+<div class="masthead"><span><b>海運ウィークリー</b> #001</span><span>2026.12.08–16</span></div>
+<div class="progress"><i id="prog"></i></div>
+
+<!-- 1. つかみ 0–5s -->
+<section class="scene" data-in="0" data-out="5">
+  <div class="kicker muted" data-in="0.2">今週の海運市況</div>
+  <div class="headline" data-in="0.5">危険は<em>増えている</em>。</div>
+  <div class="headline" data-in="1.6">なのに、運賃は<br><em>下がっている</em>。</div>
+</section>
+
+<!-- 2. ホルムズ 5–13s -->
+<section class="scene" data-in="5" data-out="13">
+  <div class="kicker amber" data-in="5.1">STRAIT OF HORMUZ</div>
+  <div class="headline" data-in="5.3">12月、タンカー被弾は<br><em>5件目</em>。</div>
+  <div class="bars">
+    <div class="bar" data-in="6.6">
+      <div class="name"><span>紛争前（2025年の基準）</span><span>138隻/日</span></div>
+      <div class="track"><div class="fill" style="background:var(--muted)" data-grow="6.8" data-to="100"></div></div>
+    </div>
+    <div class="bar" data-in="7.6">
+      <div class="name"><span>12月10〜12日（米国誘導分）</span><span>32隻/日</span></div>
+      <div class="track"><div class="fill" style="background:var(--amber)" data-grow="7.8" data-to="23.2"></div></div>
+    </div>
+  </div>
+  <div class="src" data-in="8.4">UKMTO・JMIC（Cyprus Mail, 2026-12-14）</div>
+</section>
+
+<!-- 3. VLCC 13–21s -->
+<section class="scene" data-in="13" data-out="21">
+  <div class="kicker amber" data-in="13.1">VLCC 中東→中国（TD3C）</div>
+  <div class="headline" data-in="13.3">それでも、<br><em>VLCCは下げている</em>。</div>
+  <div style="margin-top:60px" data-in="14.6">
+    <div class="big"><span data-count="14.7" data-from="1100000" data-to="1035219" data-fmt="usd">$1,035,219</span><small>/日</small></div>
+    <div class="label">往復TCE　WS975（前週比 約−7pt）</div>
+  </div>
+  <div class="src" data-in="15.6">Baltic Exchange週報（The Edge Malaysia, 2026-12-11）</div>
+</section>
+
+<!-- 4. なぜ 21–29s -->
+<section class="scene" data-in="21" data-out="29">
+  <div class="rule" data-in="21.1"></div>
+  <div class="quote" data-in="21.3">市場は「危険の大きさ」ではなく、<br><em>湾から出てくる貨物の量</em>で<br>値を付け始めた。</div>
+  <div class="sub" data-in="23.6">中東湾岸の積み出しは <strong>日量680万バレル</strong>。<br>9月中旬の水準まで落ちた。</div>
+  <div class="src" data-in="24.2">Kpler（2026-12-04）</div>
+</section>
+
+<!-- 5. コンテナ 29–37s -->
+<section class="scene" data-in="29" data-out="37">
+  <div class="kicker cyan" data-in="29.1">CONTAINER　SCFI 12/11</div>
+  <div class="headline cyan" data-in="29.3">欧州向けは<br><em>1週間で+13%</em>。</div>
+  <div class="bars">
+    <div class="bar" data-in="30.4">
+      <div class="name"><span>上海→北欧州</span><span style="color:var(--green)">+13.19%</span></div>
+      <div class="track"><div class="fill" style="background:var(--cyan)" data-grow="30.6" data-to="100"></div></div>
+    </div>
+    <div class="bar" data-in="31.0">
+      <div class="name"><span>上海→地中海</span><span style="color:var(--green)">+10.95%</span></div>
+      <div class="track"><div class="fill" style="background:var(--cyan)" data-grow="31.2" data-to="83"></div></div>
+    </div>
+    <div class="bar" data-in="31.6">
+      <div class="name"><span>上海→米西岸</span><span style="color:var(--red)">−3.15%</span></div>
+      <div class="track"><div class="fill" style="background:var(--red)" data-grow="31.8" data-to="24"></div></div>
+    </div>
+  </div>
+  <div class="src" data-in="32.4">SCFI（ShipUniverse, 2026-12-12）</div>
+</section>
+
+<!-- 6. でも 37–47s -->
+<section class="scene" data-in="37" data-out="47">
+  <div class="kicker cyan" data-in="37.1">BUT</div>
+  <div class="headline cyan" data-in="37.3">足元は<em>細い</em>。</div>
+  <div class="bars">
+    <div class="bar" data-in="38.5">
+      <div class="name"><span>提供船腹（1〜11月, 前年比）</span><span>+9.6%</span></div>
+      <div class="track"><div class="fill" style="background:var(--cyan)" data-grow="38.7" data-to="100"></div></div>
+    </div>
+    <div class="bar" data-in="39.4">
+      <div class="name"><span>需要の伸び（年間見通し）</span><span>+2.3%</span></div>
+      <div class="track"><div class="fill" style="background:var(--muted)" data-grow="39.6" data-to="24"></div></div>
+    </div>
+  </div>
+  <div class="sub" data-in="41.2">さらにマースクが、アジア〜欧州の<br><strong>3サービスをスエズ経由に戻す</strong>（〜1/14）。</div>
+  <div class="src" data-in="41.8">Drewry・Maersk（ShipUniverse, 2026-12-10／12）</div>
+</section>
+
+<!-- 7. 結論 47–55s -->
+<section class="scene" data-in="47" data-out="55">
+  <div class="rule" data-in="47.1"></div>
+  <div class="quote" data-in="47.3">運賃を支えているのは需要ではない。<br><em>混乱による船腹の目減り</em>だ。</div>
+  <div class="sub" data-in="49.8">混乱がほどけ、船が戻ってくる年明け。<br>最初の山場は<strong>旧正月明けの2月</strong>。</div>
+</section>
+
+<!-- 8. 締め 55–60s -->
+<section class="scene" data-in="55" data-out="60.1">
+  <div class="kicker muted" data-in="55.1">FULL REPORT</div>
+  <div class="cta" data-in="55.3">全文はnoteで。</div>
+  <div class="handle" data-in="55.9">@（アカウント名）</div>
+</section>
+
+<div class="foot">出典は各画面に記載。公開情報にもとづく市況解説であり、投資助言ではありません。</div>
+
+<script>
+  const DURATION = 60;
+  const FADE = 0.45;
+  const ease = (x) => 1 - Math.pow(1 - Math.min(Math.max(x, 0), 1), 3);
+  const fmt = { usd: (v) => '$' + Math.round(v).toLocaleString('en-US') };
+
+  // 時刻 t（秒）の画面を描く。録画スクリプトから1コマずつ呼ぶ。
+  window.setTime = (t) => {
+    document.getElementById('prog').style.width = (Math.min(t / DURATION, 1) * 100) + '%';
+    for (const el of document.querySelectorAll('[data-in]')) {
+      const start = +el.dataset.in;
+      const scene = el.closest('.scene');
+      const end = +(el.dataset.out ?? scene?.dataset.out ?? DURATION + 1);
+      const fin = ease((t - start) / FADE);
+      const fout = ease((t - (end - FADE)) / FADE);
+      const op = t < start || t >= end ? 0 : fin * (1 - fout);
+      el.style.opacity = op;
+      if (!el.classList.contains('scene')) el.style.transform = `translateY(${(1 - fin) * 28}px)`;
+    }
+    for (const el of document.querySelectorAll('[data-grow]')) {
+      el.style.width = (ease((t - +el.dataset.grow) / 0.9) * +el.dataset.to) + '%';
+    }
+    for (const el of document.querySelectorAll('[data-count]')) {
+      const p = ease((t - +el.dataset.count) / 1.2);
+      el.textContent = fmt[el.dataset.fmt](+el.dataset.from + (+el.dataset.to - +el.dataset.from) * p);
+    }
+  };
+  window.DURATION = DURATION;
+  setTime(new URLSearchParams(location.search).has('t') ? +new URLSearchParams(location.search).get('t') : 2.5);
+</script>
+</body>
+</html>
