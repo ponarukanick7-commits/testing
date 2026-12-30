@@ -1,0 +1,372 @@
+{
+ "time": "2026-12-30T12:51:41+00:00",
+ "untested": 158,
+ "markets": {
+  "BTC-USD": {
+   "price": 48636.22,
+   "price_time": "2026-12-30T12:51:24+00:00",
+   "last_bar": "2026-12-29",
+   "source": "Yahoo v8 chart BTC-USD",
+   "ret_1d": -0.019033034416780836,
+   "ret_20d": -0.047343210599251506,
+   "ret_1y": -0.44877090811805465,
+   "vol_ann": 0.7123801322271065,
+   "vs_200d": -0.295414292997321,
+   "volume_ratio": 0.5963883619788806,
+   "funding_7d_ann": 0.07009854935618999,
+   "funding_pctile_1y": 0.8383561643835616,
+   "funding_date": "2026-12-29",
+   "funding_estimated": true,
+   "oi_7d": 0.033678333913620406,
+   "news": {
+    "title": "The World\u2019s Biggest Bitcoin ETF Has Given Up All Its Gains. Is It Time to Buy, or Is the Quantum Risk Too Great?",
+    "source": "https://finance.yahoo.com/markets/crypto/articles/world-biggest-bitcoin-etf-given-202002370.html",
+    "time": "2026-12-29T20:20:02+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "ETH-USD": {
+   "price": 1576.73,
+   "price_time": "2026-12-30T12:51:24+00:00",
+   "last_bar": "2026-12-29",
+   "source": "Yahoo v8 chart ETH-USD",
+   "ret_1d": -0.0233062778189278,
+   "ret_20d": 0.017636553383432396,
+   "ret_1y": -0.4764997854801911,
+   "vol_ann": 0.7121861843932303,
+   "vs_200d": -0.24456898718215103,
+   "volume_ratio": 0.5749209834865829,
+   "funding_7d_ann": 0.05217562097660497,
+   "funding_pctile_1y": 0.736986301369863,
+   "funding_date": "2026-12-29",
+   "funding_estimated": true,
+   "oi_7d": 0.020289661151995597,
+   "news": {
+    "title": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027",
+    "source": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-26-221603448.html",
+    "time": "2026-12-26T22:16:03+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "SOL-USD": {
+   "price": 60.27,
+   "price_time": "2026-12-30T12:51:20+00:00",
+   "last_bar": "2026-12-29",
+   "source": "Yahoo v8 chart SOL-USD",
+   "ret_1d": -0.012230944394835963,
+   "ret_20d": -0.049773438569143846,
+   "ret_1y": -0.518546721550699,
+   "vol_ann": 0.7434757756952417,
+   "vs_200d": -0.30133260180980526,
+   "volume_ratio": 0.48969441408217645,
+   "funding_7d_ann": 0.0486700120596057,
+   "funding_pctile_1y": 0.7808219178082192,
+   "funding_date": "2026-12-29",
+   "funding_estimated": true,
+   "oi_7d": -0.005088955815009899,
+   "news": {
+    "title": "XRP or Solana: Which Has Benefited More From ETF Demand Since Launch?",
+    "source": "https://finance.yahoo.com/markets/crypto/articles/xrp-solana-benefited-more-etf-165339709.html",
+    "time": "2026-12-26T16:53:39+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "XRP-USD": {
+   "price": 0.7548,
+   "price_time": "2026-12-30T12:51:24+00:00",
+   "last_bar": "2026-12-29",
+   "source": "Yahoo v8 chart XRP-USD",
+   "ret_1d": -0.02945637792241651,
+   "ret_20d": -0.08121908454598492,
+   "ret_1y": -0.5943771842172225,
+   "vol_ann": 0.6854235730593508,
+   "vs_200d": -0.3472975393697396,
+   "volume_ratio": 0.5065937262421706,
+   "funding_7d_ann": 0.07391506158786876,
+   "funding_pctile_1y": 0.9068493150684932,
+   "funding_date": "2026-12-29",
+   "funding_estimated": true,
+   "oi_7d": -0.0017994870969181287,
+   "news": {
+    "title": "South Korea\u2019s GOPAX Partially Resumes Crypto Services 52 Days After Security Threat",
+    "source": "https://finance.yahoo.com/markets/crypto/articles/south-korea-gopax-partially-resumes-172800374.html",
+    "time": "2026-12-28T17:28:00+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "BNB-USD": {
+   "price": 460.73,
+   "price_time": "2026-12-30T12:51:02+00:00",
+   "last_bar": "2026-12-29",
+   "source": "Yahoo v8 chart BNB-USD",
+   "ret_1d": -0.01273103337393311,
+   "ret_20d": -0.0032339988623829585,
+   "ret_1y": -0.46370180047020415,
+   "vol_ann": 0.6826313331982504,
+   "vs_200d": -0.27061639738698107,
+   "volume_ratio": 0.559688428823554,
+   "funding_7d_ann": 0.0665424042067308,
+   "funding_pctile_1y": 0.9287671232876712,
+   "funding_date": "2026-12-29",
+   "funding_estimated": true,
+   "oi_7d": -0.027895453351053257,
+   "news": {
+    "title": "CZ's YZi Labs Buys Nearly 483,000 BNB Standard Shares, SEC Filing Shows",
+    "source": "https://finance.yahoo.com/markets/stocks/articles/czs-yzi-labs-buys-nearly-014500358.html",
+    "time": "2026-12-29T01:45:00+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "DOGE-USD": {
+   "price": 0.04679,
+   "price_time": "2026-12-30T12:51:26+00:00",
+   "last_bar": "2026-12-29",
+   "source": "Yahoo v8 chart DOGE-USD",
+   "ret_1d": -0.026223212975626353,
+   "ret_20d": -0.06450827976312523,
+   "ret_1y": -0.6233031914564249,
+   "vol_ann": 0.7935904432849148,
+   "vs_200d": -0.36886425251490274,
+   "volume_ratio": 0.6202025822132646,
+   "funding_7d_ann": 0.07439098805003842,
+   "funding_pctile_1y": 0.8657534246575342,
+   "funding_date": "2026-12-29",
+   "funding_estimated": true,
+   "oi_7d": 0.047189281263666505,
+   "news": {
+    "title": "21shares to Liquidate Six U.S.-Listed ETFs (TSX-V:TXXH)",
+    "source": "https://finance.yahoo.com/markets/crypto/articles/21shares-liquidate-six-u-listed-213008414.html",
+    "time": "2026-12-23T21:30:08+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "SPY": {
+   "price": 736.27,
+   "price_time": "2026-12-29T21:00:00+00:00",
+   "last_bar": "2026-12-29",
+   "source": "Yahoo v8 chart SPY",
+   "ret_1d": -0.0031276198991893045,
+   "ret_20d": 0.007846011968447586,
+   "ret_1y": 0.07841396270095369,
+   "vol_ann": 0.22619330028125856,
+   "vs_200d": 0.0035642812572722615,
+   "volume_ratio": 0.683876632204772,
+   "news": {
+    "title": "The S&P 500 and the Dow Just Flashed Death Crosses on the Same Day",
+    "source": "https://finance.yahoo.com/markets/stocks/articles/p-500-dow-just-flashed-120330010.html",
+    "time": "2026-12-30T12:03:30+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "QQQ": {
+   "price": 674.72,
+   "price_time": "2026-12-29T21:00:00+00:00",
+   "last_bar": "2026-12-29",
+   "source": "Yahoo v8 chart QQQ",
+   "ret_1d": -0.0058202253031635065,
+   "ret_20d": 0.02696569340407562,
+   "ret_1y": 0.08704962312323716,
+   "vol_ann": 0.34277815448573884,
+   "vs_200d": -0.01854832102570736,
+   "volume_ratio": 0.5865199644823309,
+   "news": {
+    "title": "QQQ Is Ending 2026 Up 10% \u2014 Martin Varsavsky Explains How The Fund Delivered 4.6x Returns In 9 Years",
+    "source": "https://finance.yahoo.com/markets/stocks/articles/qqq-ending-2026-10-martin-044059337.html",
+    "time": "2026-12-30T04:40:59+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "IWM": {
+   "price": 266.58,
+   "price_time": "2026-12-29T21:00:00+00:00",
+   "last_bar": "2026-12-29",
+   "source": "Yahoo v8 chart IWM",
+   "ret_1d": -0.0023577145427153834,
+   "ret_20d": -0.02170608512002714,
+   "ret_1y": 0.07181989219951723,
+   "vol_ann": 0.22483932261080394,
+   "vs_200d": -0.04393677558669895,
+   "volume_ratio": 0.5398999814720745,
+   "news": {
+    "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+    "source": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-141857504.html",
+    "time": "2026-12-29T14:18:57+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "EEM": {
+   "price": 56.73,
+   "price_time": "2026-12-29T21:00:00+00:00",
+   "last_bar": "2026-12-29",
+   "source": "Yahoo v8 chart EEM",
+   "ret_1d": -0.0007046136199541086,
+   "ret_20d": -0.037369891551722656,
+   "ret_1y": 0.0552150107969982,
+   "vol_ann": 0.3319896639993741,
+   "vs_200d": -0.09450301029501595,
+   "volume_ratio": 0.6032153660880502,
+   "news": {
+    "title": "3 ETFs For Owning Samsung As Chip Rules Reshape Risk",
+    "source": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-owning-samsung-chip-190952455.html",
+    "time": "2026-12-22T19:09:52+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "TLT": {
+   "price": 79.45,
+   "price_time": "2026-12-29T21:00:00+00:00",
+   "last_bar": "2026-12-29",
+   "source": "Yahoo v8 chart TLT",
+   "ret_1d": -0.0027614061222469566,
+   "ret_20d": -0.017395685801983918,
+   "ret_1y": -0.05134859161248617,
+   "vol_ann": 0.10970380563541726,
+   "vs_200d": -0.02340266940211111,
+   "volume_ratio": 0.5763639389997448,
+   "news": {
+    "title": "Six-Figure Salary, Six-Figure Debt: Advising Gen Z's HENRYs",
+    "source": "https://finance.yahoo.com/small-business/articles/six-figure-salary-six-figure-040938313.html",
+    "time": "2026-12-29T04:09:38+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "GLD": {
+   "price": 324.24,
+   "price_time": "2026-12-29T21:00:00+00:00",
+   "last_bar": "2026-12-29",
+   "source": "Yahoo v8 chart GLD",
+   "ret_1d": -0.014527988994304741,
+   "ret_20d": -0.02381455308584035,
+   "ret_1y": -0.22196094007675604,
+   "vol_ann": 0.2650727720661974,
+   "vs_200d": -0.16692480027943335,
+   "volume_ratio": 0.6092807531366999,
+   "news": "NOT VERIFIED",
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "SLV": {
+   "price": 37.08,
+   "price_time": "2026-12-29T21:00:00+00:00",
+   "last_bar": "2026-12-29",
+   "source": "Yahoo v8 chart SLV",
+   "ret_1d": -0.016967109462795227,
+   "ret_20d": -0.04432983092337206,
+   "ret_1y": -0.4786276659299381,
+   "vol_ann": 0.47974375559019394,
+   "vs_200d": -0.34371155488782323,
+   "volume_ratio": 0.6622048344072021,
+   "news": "NOT VERIFIED",
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "USO": {
+   "price": 133.13,
+   "price_time": "2026-12-29T21:00:00+00:00",
+   "last_bar": "2026-12-29",
+   "source": "Yahoo v8 chart USO",
+   "ret_1d": -0.017490738872232514,
+   "ret_20d": -0.03157049755839403,
+   "ret_1y": 0.9440712376853746,
+   "vol_ann": 0.4184682655253459,
+   "vs_200d": -0.015112473297792195,
+   "volume_ratio": 0.55256919413447,
+   "news": {
+    "title": "Easing Oil Bills, Tech Optimism Lift European Bourses Midday",
+    "source": "https://finance.yahoo.com/markets/world-indices/articles/easing-oil-bills-tech-optimism-114359957.html",
+    "time": "2026-12-30T11:43:59+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  }
+ },
+ "leads": [
+  {
+   "idea": "BNB-USD:crowd_short:q0.8",
+   "market": "BNB-USD",
+   "family": "crowd_short",
+   "heat": 1.715,
+   "source": "Yahoo v8 chart BNB-USD",
+   "time": "2026-12-30T12:51:35+00:00",
+   "remaining": 2
+  },
+  {
+   "idea": "XRP-USD:crowd_short:q0.8",
+   "market": "XRP-USD",
+   "family": "crowd_short",
+   "heat": 1.627,
+   "source": "Yahoo v8 chart XRP-USD",
+   "time": "2026-12-30T12:51:34+00:00",
+   "remaining": 2
+  },
+  {
+   "idea": "DOGE-USD:crowd_short:q0.8",
+   "market": "DOGE-USD",
+   "family": "crowd_short",
+   "heat": 1.463,
+   "source": "Yahoo v8 chart DOGE-USD",
+   "time": "2026-12-30T12:51:37+00:00",
+   "remaining": 2
+  },
+  {
+   "idea": "BTC-USD:crowd_short:q0.8",
+   "market": "BTC-USD",
+   "family": "crowd_short",
+   "heat": 1.353,
+   "source": "Yahoo v8 chart BTC-USD",
+   "time": "2026-12-30T12:51:29+00:00",
+   "remaining": 2
+  },
+  {
+   "idea": "XRP-USD:dip:n3",
+   "market": "XRP-USD",
+   "family": "dip",
+   "heat": 1.127,
+   "source": "Yahoo v8 chart XRP-USD",
+   "time": "2026-12-30T12:51:34+00:00",
+   "remaining": 2
+  },
+  {
+   "idea": "SOL-USD:crowd_short:q0.8",
+   "market": "SOL-USD",
+   "family": "crowd_short",
+   "heat": 1.123,
+   "source": "Yahoo v8 chart SOL-USD",
+   "time": "2026-12-30T12:51:32+00:00",
+   "remaining": 2
+  },
+  {
+   "idea": "SPY:month_turn:days3",
+   "market": "SPY",
+   "family": "month_turn",
+   "heat": 1.0,
+   "source": "Yahoo v8 chart SPY",
+   "time": "2026-12-30T12:51:37+00:00",
+   "remaining": 1
+  },
+  {
+   "idea": "QQQ:month_turn:days3",
+   "market": "QQQ",
+   "family": "month_turn",
+   "heat": 1.0,
+   "source": "Yahoo v8 chart QQQ",
+   "time": "2026-12-30T12:51:38+00:00",
+   "remaining": 1
+  },
+  {
+   "idea": "IWM:month_turn:days3",
+   "market": "IWM",
+   "family": "month_turn",
+   "heat": 1.0,
+   "source": "Yahoo v8 chart IWM",
+   "time": "2026-12-30T12:51:39+00:00",
+   "remaining": 1
+  },
+  {
+   "idea": "EEM:month_turn:days3",
+   "market": "EEM",
+   "family": "month_turn",
+   "heat": 1.0,
+   "source": "Yahoo v8 chart EEM",
+   "time": "2026-12-30T12:51:39+00:00",
+   "remaining": 1
+  }
+ ]
+}

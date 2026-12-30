@@ -1,0 +1,38 @@
+# Runs the paper desk around the clock. GitHub only starts schedules from the default branch,
+# so this does nothing until it is merged. Results are committed to the `desk-state` branch.
+name: trading-desk
+on:
+  schedule:
+    - cron: "35 * * * *"     # hourly; the desk works out which routines are due
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: trading-desk
+  cancel-in-progress: false
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      DESK_DIR: ${{ github.workspace }}/state/desk
+      DESK_CACHE: ${{ github.workspace }}/cache
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: code}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - run: pip install -q -r code/trading_desk/requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: cache/binance
+          key: binance-${{ github.run_id }}
+          restore-keys: binance-
+      - name: Open the desk
+        run: bash code/trading_desk/state.sh open
+        env: {GH_TOKEN: "${{ github.token }}"}
+      - name: Tick
+        run: python code/trading_desk tick
+      - name: Save the desk
+        if: always()
+        run: bash code/trading_desk/state.sh save

@@ -1,0 +1,8 @@
+# Owner-edited only. No bot writes this file; the auditor journals any change.
+mode: paper              # the only mode this code supports
+risk_per_trade: 0.005    # 0.5% of equity between entry and stop
+daily_loss_halt: 0.02    # no new trades after -2% on the UTC day
+max_drawdown: 0.15       # 15% below peak writes desk/KILL
+max_position: 0.25       # largest single position, share of equity
+max_gross: 1.00          # all positions together: no leverage
+short_allowed: [crypto]  # ETFs are never shorted
