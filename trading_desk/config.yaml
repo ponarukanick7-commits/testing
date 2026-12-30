@@ -1,0 +1,41 @@
+# The four desk answers (blueprint page 01) are DEFAULTS. Edit them to suit you.
+# Money limits live in desk/risk.yaml, not here.
+account_size: 10000        # paper USD
+max_leads: 10              # SCOUT's nightly cap
+split: 0.70                # oldest share QUANT may see; the rest is locked for SKEPTIC
+history_start: "2005-01-01"
+
+# Cost per side in basis points at 1x. Every test runs at 2x these.
+markets:
+  BTC-USD: {kind: crypto, perp: BTCUSDT, fee: 10, spread: 2, slip: 3, news: bitcoin}
+  ETH-USD: {kind: crypto, perp: ETHUSDT, fee: 10, spread: 2, slip: 3, news: ethereum}
+  SOL-USD: {kind: crypto, perp: SOLUSDT, fee: 10, spread: 3, slip: 4, news: solana}
+  XRP-USD: {kind: crypto, perp: XRPUSDT, fee: 10, spread: 3, slip: 4, news: xrp}
+  BNB-USD: {kind: crypto, perp: BNBUSDT, fee: 10, spread: 3, slip: 4, news: bnb}
+  DOGE-USD: {kind: crypto, perp: DOGEUSDT, fee: 10, spread: 3, slip: 4, news: dogecoin}
+  SPY: {kind: etf, fee: 1, spread: 1, slip: 1, news: SPY}
+  QQQ: {kind: etf, fee: 1, spread: 1, slip: 1, news: QQQ}
+  IWM: {kind: etf, fee: 1, spread: 1, slip: 2, news: IWM}
+  EEM: {kind: etf, fee: 1, spread: 2, slip: 2, news: EEM}
+  TLT: {kind: etf, fee: 1, spread: 1, slip: 2, news: TLT}
+  GLD: {kind: etf, fee: 1, spread: 1, slip: 2, news: gold price}
+  SLV: {kind: etf, fee: 1, spread: 3, slip: 2, news: silver price}
+  USO: {kind: etf, fee: 1, spread: 2, slip: 3, news: crude oil}
+
+# UTC, chosen so crypto's daily bar (closes 00:00) is final before QUANT runs.
+routines:
+  scout:   "22:00"
+  analyst: "23:00"
+  quant:   "00:30"
+  skeptic: "02:30"
+  risk:    "05:30"
+  chief:   "07:00"
+  auditor: "every 4h"
+  lesson:  "sun 12:00"
+
+events:   # shown in the brief, never traded on
+  - {date: "2027-01-05", what: "US JOLTS 10:00 ET", source: "https://www.bls.gov/schedule/2027/01_sched_list.htm"}
+  - {date: "2027-01-08", what: "US jobs report 08:30 ET", source: "https://www.bls.gov/schedule/news_release/empsit.htm"}
+  - {date: "2027-01-13", what: "US CPI 08:30 ET", source: "https://www.bls.gov/schedule/news_release/cpi.htm"}
+  - {date: "2027-01-14", what: "US PPI 08:30 ET", source: "https://www.bls.gov/schedule/news_release/ppi.htm"}
+  - {date: "2027-01-27", what: "FOMC decision 14:00 ET", source: "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"}
