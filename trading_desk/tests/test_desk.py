@@ -192,3 +192,16 @@ def test_incomplete_bar_is_flagged():
         timestamp=[day, day + 86400], indicators=dict(quote=[q], adjclose=[dict(adjclose=[1., 1.])]))])))
     df, _ = data.parse_yahoo(raw, "crypto", datetime(2026, 12, 30, 9, tzinfo=timezone.utc))
     assert list(df.complete) == [True, False]
+
+
+def test_dashboard_embeds_data_safely(desk):
+    import dashboard, json
+    S.append_csv("ledger.csv", S.LEDGER, dict(idea="SPY:trend:n20", verdict="KILL", reason="x",
+                 gates="RERUN ok Sharpe 1.0 vs logged 1.0 | LUCK FAIL t 1.19 (need 3.00 after 10 ideas)"))
+    S.save("leads/2026-12-30.json", dict(time="t", markets=dict(SPY=dict(news=dict(title="</script><b>", source="https://x")))))
+    dashboard.build()
+    html = (desk / "dashboard.html").read_text()
+    assert html.count("</script>") == (Path(__file__).parent.parent / "dashboard.html").read_text().count("</script>")
+    d = json.loads(html.split('id="data">')[1].split("</script>")[0])
+    row = next(i for i in d["ideas"] if i["verdict"])
+    assert [g["ok"] for g in row["gates"]] == [True, False] and len(d["ideas"]) == 158

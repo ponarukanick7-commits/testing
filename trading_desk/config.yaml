@@ -34,8 +34,8 @@ routines:
   lesson:  "sun 12:00"
 
 events:   # shown in the brief, never traded on
-  - {date: "2027-01-05", what: "US JOLTS 10:00 ET", source: "https://www.bls.gov/schedule/2027/01_sched_list.htm"}
-  - {date: "2027-01-08", what: "US jobs report 08:30 ET", source: "https://www.bls.gov/schedule/news_release/empsit.htm"}
-  - {date: "2027-01-13", what: "US CPI 08:30 ET", source: "https://www.bls.gov/schedule/news_release/cpi.htm"}
-  - {date: "2027-01-14", what: "US PPI 08:30 ET", source: "https://www.bls.gov/schedule/news_release/ppi.htm"}
-  - {date: "2027-01-27", what: "FOMC decision 14:00 ET", source: "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"}
+  - {date: "2027-01-05", what: "US JOLTS 10:00 ET", ja: "米求人件数（JOLTS）", source: "https://www.bls.gov/schedule/2027/01_sched_list.htm"}
+  - {date: "2027-01-08", what: "US jobs report 08:30 ET", ja: "米雇用統計", source: "https://www.bls.gov/schedule/news_release/empsit.htm"}
+  - {date: "2027-01-13", what: "US CPI 08:30 ET", ja: "米消費者物価指数（CPI）", source: "https://www.bls.gov/schedule/news_release/cpi.htm"}
+  - {date: "2027-01-14", what: "US PPI 08:30 ET", ja: "米生産者物価指数（PPI）", source: "https://www.bls.gov/schedule/news_release/ppi.htm"}
+  - {date: "2027-01-27", what: "FOMC decision 14:00 ET", ja: "FOMC 政策金利の発表", source: "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"}

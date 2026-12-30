@@ -1,7 +1,7 @@
 """Which routine is due. Each tick runs what was missed, in order, once."""
 from datetime import datetime, timedelta
 import fcntl, traceback
-import bots, data
+import bots, dashboard, data
 import store as S
 from store import CFG
 
@@ -69,5 +69,6 @@ def tick():
             S.journal("ERROR", bot="executor", error=f"{type(e).__name__}: {e}")
             traceback.print_exc()
             ok = False
+        dashboard.build()
         return ok
     return locked(go)

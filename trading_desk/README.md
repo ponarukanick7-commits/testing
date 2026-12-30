@@ -10,6 +10,7 @@ pip install -r trading_desk/requirements.txt
 python trading_desk night     # the whole pipeline once, now
 python trading_desk daemon    # stay on, each bot at its time (UTC)
 python trading_desk brief     # latest morning brief
+python trading_desk dashboard # rebuild desk/dashboard.html (Japanese)
 python trading_desk status
 python trading_desk kill      # write desk/KILL: no new trades
 python -m pytest trading_desk/tests
@@ -18,6 +19,9 @@ python -m pytest trading_desk/tests
 To run with your computer off, merge to `main`. `.github/workflows/trading-desk.yml` then wakes hourly, runs what is due and
 commits results to the `desk-state` branch. That branch is as public as the repository. To stop it under GitHub Actions,
 disable the workflow, or add a file `desk/KILL` on `desk-state`.
+
+`dashboard.html` is the dashboard page. Every tick writes a filled copy to `desk/dashboard.html`. Once merged, GitHub Pages
+serves the page at `/trading_desk/dashboard.html`, where it loads the newest `desk-state` data.
 
 ## The night (UTC)
 

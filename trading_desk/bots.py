@@ -405,6 +405,7 @@ def auditor():
         issues.append("risk.yaml changed since the last check; confirm that was you")
     st["risk_hash"] = h
     S.save("state.json", st)
+    S.append_csv("equity.csv", ["time", "equity"], dict(equity=round(b["equity"], 2)))
     S.save("health.json", dict(time=S.stamp(), issues=issues, kill=S.killed(), equity=b["equity"]))
 
 
