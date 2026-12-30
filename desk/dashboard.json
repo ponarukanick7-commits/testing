@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T17:25:01+00:00",
- "read": "2026-12-30T12:51:41+00:00",
+ "updated": "2026-12-30T22:22:19+00:00",
+ "read": "2026-12-30T22:22:19+00:00",
  "runner": "github",
  "kill": null,
  "issues": [],
@@ -25,6 +25,10 @@
  "equity": [
   {
    "time": "2026-12-30T17:25:01+00:00",
+   "equity": "10000.0"
+  },
+  {
+   "time": "2026-12-30T22:21:40+00:00",
    "equity": "10000.0"
   }
  ],
@@ -1165,8 +1169,8 @@
  ],
  "markets": {
   "BTC-USD": {
-   "price": 48636.22,
-   "price_time": "2026-12-30T12:51:24+00:00",
+   "price": 49545.54,
+   "price_time": "2026-12-30T22:21:34+00:00",
    "last_bar": "2026-12-29",
    "ret_1d": -0.019033034416780836,
    "ret_20d": -0.047343210599251506,
@@ -1174,20 +1178,20 @@
    "vs_200d": -0.295414292997321,
    "funding_7d_ann": 0.07009854935618999,
    "news": {
-    "title": "The World\u2019s Biggest Bitcoin ETF Has Given Up All Its Gains. Is It Time to Buy, or Is the Quantum Risk Too Great?",
-    "source": "https://finance.yahoo.com/markets/crypto/articles/world-biggest-bitcoin-etf-given-202002370.html",
-    "time": "2026-12-29T20:20:02+00:00"
+    "title": "Bitcoin ETFs to Buy on the Dip as 2027 Price Forecasts Stretch to $150,000",
+    "source": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-etfs-buy-dip-2027-143600088.html",
+    "time": "2026-12-30T14:36:00+00:00"
    }
   },
   "ETH-USD": {
-   "price": 1576.73,
-   "price_time": "2026-12-30T12:51:24+00:00",
+   "price": 1585.64,
+   "price_time": "2026-12-30T22:21:39+00:00",
    "last_bar": "2026-12-29",
    "ret_1d": -0.0233062778189278,
    "ret_20d": 0.017636553383432396,
    "ret_1y": -0.4764997854801911,
    "vs_200d": -0.24456898718215103,
-   "funding_7d_ann": 0.05217562097660497,
+   "funding_7d_ann": 0.05217562097660506,
    "news": {
     "title": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027",
     "source": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-26-221603448.html",
@@ -1195,8 +1199,8 @@
    }
   },
   "SOL-USD": {
-   "price": 60.27,
-   "price_time": "2026-12-30T12:51:20+00:00",
+   "price": 60.01,
+   "price_time": "2026-12-30T22:21:47+00:00",
    "last_bar": "2026-12-29",
    "ret_1d": -0.012230944394835963,
    "ret_20d": -0.049773438569143846,
@@ -1210,29 +1214,29 @@
    }
   },
   "XRP-USD": {
-   "price": 0.7548,
-   "price_time": "2026-12-30T12:51:24+00:00",
+   "price": 0.7555,
+   "price_time": "2026-12-30T22:21:53+00:00",
    "last_bar": "2026-12-29",
    "ret_1d": -0.02945637792241651,
    "ret_20d": -0.08121908454598492,
    "ret_1y": -0.5943771842172225,
    "vs_200d": -0.3472975393697396,
-   "funding_7d_ann": 0.07391506158786876,
+   "funding_7d_ann": 0.07391506158786885,
    "news": {
-    "title": "South Korea\u2019s GOPAX Partially Resumes Crypto Services 52 Days After Security Threat",
-    "source": "https://finance.yahoo.com/markets/crypto/articles/south-korea-gopax-partially-resumes-172800374.html",
-    "time": "2026-12-28T17:28:00+00:00"
+    "title": "We Asked ChatGPT What Could Make XRP Lose Another Half of Its Value",
+    "source": "https://finance.yahoo.com/markets/crypto/articles/asked-chatgpt-could-xrp-lose-173032256.html",
+    "time": "2026-12-30T17:30:32+00:00"
    }
   },
   "BNB-USD": {
-   "price": 460.73,
-   "price_time": "2026-12-30T12:51:02+00:00",
+   "price": 462.42,
+   "price_time": "2026-12-30T22:21:55+00:00",
    "last_bar": "2026-12-29",
    "ret_1d": -0.01273103337393311,
    "ret_20d": -0.0032339988623829585,
    "ret_1y": -0.46370180047020415,
    "vs_200d": -0.27061639738698107,
-   "funding_7d_ann": 0.0665424042067308,
+   "funding_7d_ann": 0.06654240420673053,
    "news": {
     "title": "CZ's YZi Labs Buys Nearly 483,000 BNB Standard Shares, SEC Filing Shows",
     "source": "https://finance.yahoo.com/markets/stocks/articles/czs-yzi-labs-buys-nearly-014500358.html",
@@ -1240,14 +1244,14 @@
    }
   },
   "DOGE-USD": {
-   "price": 0.04679,
-   "price_time": "2026-12-30T12:51:26+00:00",
+   "price": 0.04677,
+   "price_time": "2026-12-30T22:22:02+00:00",
    "last_bar": "2026-12-29",
    "ret_1d": -0.026223212975626353,
    "ret_20d": -0.06450827976312523,
    "ret_1y": -0.6233031914564249,
    "vs_200d": -0.36886425251490274,
-   "funding_7d_ann": 0.07439098805003842,
+   "funding_7d_ann": 0.07439098805003838,
    "news": {
     "title": "21shares to Liquidate Six U.S.-Listed ETFs (TSX-V:TXXH)",
     "source": "https://finance.yahoo.com/markets/crypto/articles/21shares-liquidate-six-u-listed-213008414.html",
@@ -1255,55 +1259,55 @@
    }
   },
   "SPY": {
-   "price": 736.27,
-   "price_time": "2026-12-29T21:00:00+00:00",
-   "last_bar": "2026-12-29",
-   "ret_1d": -0.0031276198991893045,
-   "ret_20d": 0.007846011968447586,
-   "ret_1y": 0.07841396270095369,
-   "vs_200d": 0.0035642812572722615,
+   "price": 729.61,
+   "price_time": "2026-12-30T21:00:00+00:00",
+   "last_bar": "2026-12-30",
+   "ret_1d": -0.009045640869538074,
+   "ret_20d": -0.009554532238385094,
+   "ret_1y": 0.07248099394467267,
+   "vs_200d": -0.005973737833687265,
    "news": {
-    "title": "The S&P 500 and the Dow Just Flashed Death Crosses on the Same Day",
-    "source": "https://finance.yahoo.com/markets/stocks/articles/p-500-dow-just-flashed-120330010.html",
-    "time": "2026-12-30T12:03:30+00:00"
+    "title": "Baidu Stock Trades for Less Than Its Net Cash and Investments. Buy the Dip?",
+    "source": "https://finance.yahoo.com/markets/stocks/articles/baidu-stock-trades-less-net-213235597.html",
+    "time": "2026-12-30T21:32:35+00:00"
    }
   },
   "QQQ": {
-   "price": 674.72,
-   "price_time": "2026-12-29T21:00:00+00:00",
-   "last_bar": "2026-12-29",
-   "ret_1d": -0.0058202253031635065,
-   "ret_20d": 0.02696569340407562,
-   "ret_1y": 0.08704962312323716,
-   "vs_200d": -0.01854832102570736,
+   "price": 669.63,
+   "price_time": "2026-12-30T21:00:00+00:00",
+   "last_bar": "2026-12-30",
+   "ret_1d": -0.007543819719769473,
+   "ret_20d": 0.001177005234378914,
+   "ret_1y": 0.08409670333840014,
+   "vs_200d": -0.026464352989092554,
    "news": {
-    "title": "QQQ Is Ending 2026 Up 10% \u2014 Martin Varsavsky Explains How The Fund Delivered 4.6x Returns In 9 Years",
-    "source": "https://finance.yahoo.com/markets/stocks/articles/qqq-ending-2026-10-martin-044059337.html",
-    "time": "2026-12-30T04:40:59+00:00"
+    "title": "Exchange-Traded Funds Lower as US Equities Drop After Midday",
+    "source": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-us-180916043.html",
+    "time": "2026-12-30T18:09:16+00:00"
    }
   },
   "IWM": {
-   "price": 266.58,
-   "price_time": "2026-12-29T21:00:00+00:00",
-   "last_bar": "2026-12-29",
-   "ret_1d": -0.0023577145427153834,
-   "ret_20d": -0.02170608512002714,
-   "ret_1y": 0.07181989219951723,
-   "vs_200d": -0.04393677558669895,
+   "price": 262.45,
+   "price_time": "2026-12-30T21:00:00+00:00",
+   "last_bar": "2026-12-30",
+   "ret_1d": -0.015492439692635362,
+   "ret_20d": -0.04357396192006269,
+   "ret_1y": 0.061718067422604994,
+   "vs_200d": -0.05902198036466122,
    "news": {
-    "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
-    "source": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-141857504.html",
-    "time": "2026-12-29T14:18:57+00:00"
+    "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
+    "source": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-145040414.html",
+    "time": "2026-12-30T14:50:40+00:00"
    }
   },
   "EEM": {
-   "price": 56.73,
-   "price_time": "2026-12-29T21:00:00+00:00",
-   "last_bar": "2026-12-29",
-   "ret_1d": -0.0007046136199541086,
-   "ret_20d": -0.037369891551722656,
-   "ret_1y": 0.0552150107969982,
-   "vs_200d": -0.09450301029501595,
+   "price": 56.37,
+   "price_time": "2026-12-30T21:00:00+00:00",
+   "last_bar": "2026-12-30",
+   "ret_1d": -0.006345859567362333,
+   "ret_20d": -0.05392716029108735,
+   "ret_1y": 0.051204345312146016,
+   "vs_200d": -0.10018426945747605,
    "news": {
     "title": "3 ETFs For Owning Samsung As Chip Rules Reshape Risk",
     "source": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-owning-samsung-chip-190952455.html",
@@ -1311,51 +1315,51 @@
    }
   },
   "TLT": {
-   "price": 79.45,
-   "price_time": "2026-12-29T21:00:00+00:00",
-   "last_bar": "2026-12-29",
-   "ret_1d": -0.0027614061222469566,
-   "ret_20d": -0.017395685801983918,
-   "ret_1y": -0.05134859161248617,
-   "vs_200d": -0.02340266940211111,
+   "price": 79.17,
+   "price_time": "2026-12-30T21:00:00+00:00",
+   "last_bar": "2026-12-30",
+   "ret_1d": -0.0035242138458391192,
+   "ret_20d": -0.004862350401666826,
+   "ret_1y": -0.05823392894287749,
+   "vs_200d": -0.0265649646030508,
    "news": {
-    "title": "Six-Figure Salary, Six-Figure Debt: Advising Gen Z's HENRYs",
-    "source": "https://finance.yahoo.com/small-business/articles/six-figure-salary-six-figure-040938313.html",
-    "time": "2026-12-29T04:09:38+00:00"
+    "title": "The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors",
+    "source": "https://finance.yahoo.com/markets/stocks/articles/10-treasury-yield-above-5-181739881.html",
+    "time": "2026-12-30T18:17:39+00:00"
    }
   },
   "GLD": {
-   "price": 324.24,
-   "price_time": "2026-12-29T21:00:00+00:00",
-   "last_bar": "2026-12-29",
-   "ret_1d": -0.014527988994304741,
-   "ret_20d": -0.02381455308584035,
-   "ret_1y": -0.22196094007675604,
-   "vs_200d": -0.16692480027943335,
+   "price": 322.23,
+   "price_time": "2026-12-30T21:00:00+00:00",
+   "last_bar": "2026-12-30",
+   "ret_1d": -0.006199047953936776,
+   "ret_20d": -0.025376517617712646,
+   "ret_1y": -0.1915955693622201,
+   "vs_200d": -0.17061658810795388,
    "news": "NOT VERIFIED"
   },
   "SLV": {
-   "price": 37.08,
-   "price_time": "2026-12-29T21:00:00+00:00",
-   "last_bar": "2026-12-29",
-   "ret_1d": -0.016967109462795227,
-   "ret_20d": -0.04432983092337206,
-   "ret_1y": -0.4786276659299381,
-   "vs_200d": -0.34371155488782323,
+   "price": 36.42,
+   "price_time": "2026-12-30T21:00:00+00:00",
+   "last_bar": "2026-12-30",
+   "ret_1d": -0.01779945063423971,
+   "ret_20d": -0.06663255403168622,
+   "ret_1y": -0.4482654599255692,
+   "vs_200d": -0.3532870021340162,
    "news": "NOT VERIFIED"
   },
   "USO": {
-   "price": 133.13,
-   "price_time": "2026-12-29T21:00:00+00:00",
-   "last_bar": "2026-12-29",
-   "ret_1d": -0.017490738872232514,
-   "ret_20d": -0.03157049755839403,
-   "ret_1y": 0.9440712376853746,
-   "vs_200d": -0.015112473297792195,
+   "price": 130.31,
+   "price_time": "2026-12-30T21:00:00+00:00",
+   "last_bar": "2026-12-30",
+   "ret_1d": -0.021182357250726924,
+   "ret_20d": -0.09223270784877868,
+   "ret_1y": 0.8720010977735233,
+   "vs_200d": -0.03651927437861102,
    "news": {
-    "title": "Easing Oil Bills, Tech Optimism Lift European Bourses Midday",
-    "source": "https://finance.yahoo.com/markets/world-indices/articles/easing-oil-bills-tech-optimism-114359957.html",
-    "time": "2026-12-30T11:43:59+00:00"
+    "title": "Oil prices rise as trouble returns to the Strait of Hormuz",
+    "source": "https://finance.yahoo.com/energy/articles/oil-prices-rise-trouble-returns-221700913.html",
+    "time": "2026-12-30T22:17:00+00:00"
    }
   }
  },
@@ -1363,7 +1367,7 @@
   {
    "name": "scout",
    "spec": "22:00",
-   "last": "2026-12-30T12:51:41+00:00",
+   "last": "2026-12-30T22:22:19+00:00",
    "failed": false
   },
   {
@@ -1399,7 +1403,7 @@
   {
    "name": "auditor",
    "spec": "every 4h",
-   "last": "2026-12-30T17:25:01+00:00",
+   "last": "2026-12-30T22:21:40+00:00",
    "failed": false
   },
   {

@@ -16,3 +16,5 @@
 {"time": "2026-12-30T12:51:52+00:00", "idea": "SPY:month_turn:days3", "evidence": "UNSEEN: Sharpe 0.34 on locked 30% (need 0.5)", "owner": "CHIEF", "next": "logged forever"}
 {"time": "2026-12-30T12:51:52+00:00", "idea": "XRP-USD:dip:n3", "evidence": "UNSEEN: Sharpe 0.48 on locked 30% (need 0.5)", "owner": "CHIEF", "next": "logged forever"}
 {"time": "2026-12-30T17:25:01+00:00", "idea": "weekly lesson", "evidence": "No fills this week, so there is nothing to learn from execution yet.", "owner": "CHIEF", "next": "owner decides"}
+{"time": "2026-12-30T22:21:40+00:00", "idea": "night plan", "evidence": "14 markets in config.yaml", "owner": "SCOUT", "next": "find at most 10 leads"}
+{"time": "2026-12-30T22:22:19+00:00", "idea": "10 leads", "evidence": "leads/2026-12-30.json", "owner": "ANALYST", "next": "one card per lead"}
