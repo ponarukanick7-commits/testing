@@ -1,0 +1,15 @@
+{
+ "idea": "XRP-USD:dip:n3",
+ "MARKET": "XRP-USD, daily bars",
+ "RULE": "above the 200-day average, buy a 1-sigma 3-day pullback, sell above the 5-day average or after 10 bars; stop 3 ATR",
+ "WHO_PAYS": "forced seller: holders who need cash now and pay for immediacy",
+ "DATA": {
+  "source": "Yahoo v8 chart XRP-USD",
+  "time": "2026-12-30T12:51:34+00:00",
+  "known_to": "2024-04-01"
+ },
+ "COSTS": {
+  "round_trip_bps": 34.0,
+  "gross_edge_bps": 129.1
+ }
+}

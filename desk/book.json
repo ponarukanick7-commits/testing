@@ -1,0 +1,12 @@
+{
+ "cash": 10000.0,
+ "start": 10000.0,
+ "positions": {},
+ "orders": [],
+ "seen": [],
+ "peak": 10000.0,
+ "day": "2026-12-30",
+ "day_start": 10000.0,
+ "equity": 10000.0,
+ "gross": 0
+}
