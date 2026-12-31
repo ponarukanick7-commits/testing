@@ -18,3 +18,15 @@
 {"time": "2026-12-30T17:25:01+00:00", "idea": "weekly lesson", "evidence": "No fills this week, so there is nothing to learn from execution yet.", "owner": "CHIEF", "next": "owner decides"}
 {"time": "2026-12-30T22:21:40+00:00", "idea": "night plan", "evidence": "14 markets in config.yaml", "owner": "SCOUT", "next": "find at most 10 leads"}
 {"time": "2026-12-30T22:22:19+00:00", "idea": "10 leads", "evidence": "leads/2026-12-30.json", "owner": "ANALYST", "next": "one card per lead"}
+{"time": "2026-12-31T02:58:16+00:00", "idea": "DOGE-USD:crowd_short:q0.9", "evidence": "gross 222 bps vs cost 34 bps", "owner": "QUANT", "next": "backtest at 2x costs"}
+{"time": "2026-12-31T02:58:19+00:00", "idea": "SOL-USD:crowd_short:q0.9", "evidence": "gross 326 bps vs cost 34 bps", "owner": "QUANT", "next": "backtest at 2x costs"}
+{"time": "2026-12-31T02:58:20+00:00", "idea": "GLD:month_turn:days3", "evidence": "gross 22 bps vs cost 8 bps", "owner": "QUANT", "next": "backtest at 2x costs"}
+{"time": "2026-12-31T02:58:20+00:00", "idea": "SLV:month_turn:days3", "evidence": "gross 64 bps vs cost 12 bps", "owner": "QUANT", "next": "backtest at 2x costs"}
+{"time": "2026-12-31T02:58:21+00:00", "idea": "DOGE-USD:crowd_short:q0.9", "evidence": "trials.csv: train Sharpe -0.18, 8 trades", "owner": "SKEPTIC", "next": "six gates"}
+{"time": "2026-12-31T02:58:21+00:00", "idea": "GLD:month_turn:days3", "evidence": "trials.csv: train Sharpe 0.11, 175 trades", "owner": "SKEPTIC", "next": "six gates"}
+{"time": "2026-12-31T02:58:21+00:00", "idea": "SLV:month_turn:days3", "evidence": "trials.csv: train Sharpe 0.27, 166 trades", "owner": "SKEPTIC", "next": "six gates"}
+{"time": "2026-12-31T02:58:23+00:00", "idea": "SOL-USD:crowd_short:q0.9", "evidence": "trials.csv: train Sharpe 0.44, 12 trades", "owner": "SKEPTIC", "next": "six gates"}
+{"time": "2026-12-31T02:58:24+00:00", "idea": "DOGE-USD:crowd_short:q0.9", "evidence": "UNSEEN: Sharpe -0.47 on locked 30% (need 0.5)", "owner": "CHIEF", "next": "logged forever"}
+{"time": "2026-12-31T02:58:25+00:00", "idea": "GLD:month_turn:days3", "evidence": "LUCK: t 1.12 (need 3.02 after 20 ideas)", "owner": "CHIEF", "next": "logged forever"}
+{"time": "2026-12-31T02:58:25+00:00", "idea": "SLV:month_turn:days3", "evidence": "UNSEEN: Sharpe 0.29 on locked 30% (need 0.5)", "owner": "CHIEF", "next": "logged forever"}
+{"time": "2026-12-31T02:58:26+00:00", "idea": "SOL-USD:crowd_short:q0.9", "evidence": "LUCK: t 1.24 (need 3.02 after 20 ideas)", "owner": "CHIEF", "next": "logged forever"}

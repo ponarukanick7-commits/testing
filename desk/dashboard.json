@@ -1,9 +1,11 @@
 {
- "updated": "2026-12-30T22:22:19+00:00",
+ "updated": "2026-12-31T02:58:26+00:00",
  "read": "2026-12-30T22:22:19+00:00",
  "runner": "github",
  "kill": null,
- "issues": [],
+ "issues": [
+  "quant missed its Thu 00:30 UTC run"
+ ],
  "limits": {
   "mode": "paper",
   "risk_per_trade": 0.005,
@@ -29,6 +31,10 @@
   },
   {
    "time": "2026-12-30T22:21:40+00:00",
+   "equity": "10000.0"
+  },
+  {
+   "time": "2026-12-31T02:58:20+00:00",
    "equity": "10000.0"
   }
  ],
@@ -100,7 +106,10 @@
    "market": "BTC-USD",
    "family": "crowd_short",
    "variant": 0.9,
-   "verdict": null
+   "verdict": "DROPPED",
+   "time": "2026-12-31T02:58:17+00:00",
+   "reason": "edge -418 bps a trade does not beat 30 bps round-trip cost",
+   "gates": []
   },
   {
    "market": "BTC-USD",
@@ -290,7 +299,41 @@
    "market": "SOL-USD",
    "family": "crowd_short",
    "variant": 0.9,
-   "verdict": null
+   "verdict": "KILL",
+   "time": "2026-12-31T02:58:26+00:00",
+   "reason": "LUCK: t 1.24 (need 3.02 after 20 ideas)",
+   "gates": [
+    {
+     "name": "RERUN",
+     "ok": true,
+     "detail": "Sharpe 0.444 vs logged 0.444"
+    },
+    {
+     "name": "UNSEEN",
+     "ok": true,
+     "detail": "Sharpe 1.36 on locked 30% (need 0.5)"
+    },
+    {
+     "name": "LUCK",
+     "ok": false,
+     "detail": "t 1.24 (need 3.02 after 20 ideas)"
+    },
+    {
+     "name": "DEFLATED",
+     "ok": false,
+     "detail": "0.27 (need 0.95)"
+    },
+    {
+     "name": "COSTS",
+     "ok": true,
+     "detail": "+2.5% of capital at 2x costs"
+    },
+    {
+     "name": "SIZE",
+     "ok": false,
+     "detail": "13 trades, halves +2.6% / -0.1%"
+    }
+   ]
   },
   {
    "market": "SOL-USD",
@@ -378,7 +421,10 @@
    "market": "XRP-USD",
    "family": "dip",
    "variant": 5,
-   "verdict": null
+   "verdict": "DROPPED",
+   "time": "2026-12-31T02:58:17+00:00",
+   "reason": "edge 9 bps a trade does not beat 34 bps round-trip cost",
+   "gates": []
   },
   {
    "market": "XRP-USD",
@@ -405,7 +451,10 @@
    "market": "XRP-USD",
    "family": "crowd_short",
    "variant": 0.9,
-   "verdict": null
+   "verdict": "DROPPED",
+   "time": "2026-12-31T02:58:15+00:00",
+   "reason": "edge -1154 bps a trade does not beat 34 bps round-trip cost",
+   "gates": []
   },
   {
    "market": "XRP-USD",
@@ -486,7 +535,10 @@
    "market": "BNB-USD",
    "family": "crowd_short",
    "variant": 0.9,
-   "verdict": null
+   "verdict": "DROPPED",
+   "time": "2026-12-31T02:58:13+00:00",
+   "reason": "edge -496 bps a trade does not beat 34 bps round-trip cost",
+   "gates": []
   },
   {
    "market": "BNB-USD",
@@ -567,7 +619,41 @@
    "market": "DOGE-USD",
    "family": "crowd_short",
    "variant": 0.9,
-   "verdict": null
+   "verdict": "KILL",
+   "time": "2026-12-31T02:58:24+00:00",
+   "reason": "UNSEEN: Sharpe -0.47 on locked 30% (need 0.5)",
+   "gates": [
+    {
+     "name": "RERUN",
+     "ok": true,
+     "detail": "Sharpe -0.177 vs logged -0.177"
+    },
+    {
+     "name": "UNSEEN",
+     "ok": false,
+     "detail": "Sharpe -0.47 on locked 30% (need 0.5)"
+    },
+    {
+     "name": "LUCK",
+     "ok": false,
+     "detail": "t -0.61 (need 3.02 after 20 ideas)"
+    },
+    {
+     "name": "DEFLATED",
+     "ok": false,
+     "detail": "0.00 (need 0.95)"
+    },
+    {
+     "name": "COSTS",
+     "ok": false,
+     "detail": "-1.1% of capital at 2x costs"
+    },
+    {
+     "name": "SIZE",
+     "ok": false,
+     "detail": "9 trades, halves -0.4% / -0.7%"
+    }
+   ]
   },
   {
    "market": "DOGE-USD",
@@ -984,7 +1070,10 @@
    "market": "TLT",
    "family": "month_turn",
    "variant": 3,
-   "verdict": null
+   "verdict": "DROPPED",
+   "time": "2026-12-31T02:58:20+00:00",
+   "reason": "edge -16 bps a trade does not beat 8 bps round-trip cost",
+   "gates": []
   },
   {
    "market": "GLD",
@@ -1020,7 +1109,10 @@
    "market": "GLD",
    "family": "dip",
    "variant": 3,
-   "verdict": null
+   "verdict": "DROPPED",
+   "time": "2026-12-31T02:58:19+00:00",
+   "reason": "edge 8 bps a trade does not beat 8 bps round-trip cost",
+   "gates": []
   },
   {
    "market": "GLD",
@@ -1044,7 +1136,41 @@
    "market": "GLD",
    "family": "month_turn",
    "variant": 3,
-   "verdict": null
+   "verdict": "KILL",
+   "time": "2026-12-31T02:58:25+00:00",
+   "reason": "LUCK: t 1.12 (need 3.02 after 20 ideas)",
+   "gates": [
+    {
+     "name": "RERUN",
+     "ok": true,
+     "detail": "Sharpe 0.113 vs logged 0.113"
+    },
+    {
+     "name": "UNSEEN",
+     "ok": true,
+     "detail": "Sharpe 0.53 on locked 30% (need 0.5)"
+    },
+    {
+     "name": "LUCK",
+     "ok": false,
+     "detail": "t 1.12 (need 3.02 after 20 ideas)"
+    },
+    {
+     "name": "DEFLATED",
+     "ok": false,
+     "detail": "0.02 (need 0.95)"
+    },
+    {
+     "name": "COSTS",
+     "ok": true,
+     "detail": "+5.2% of capital at 2x costs"
+    },
+    {
+     "name": "SIZE",
+     "ok": true,
+     "detail": "251 trades, halves +0.2% / +5.0%"
+    }
+   ]
   },
   {
    "market": "SLV",
@@ -1104,7 +1230,41 @@
    "market": "SLV",
    "family": "month_turn",
    "variant": 3,
-   "verdict": null
+   "verdict": "KILL",
+   "time": "2026-12-31T02:58:25+00:00",
+   "reason": "UNSEEN: Sharpe 0.29 on locked 30% (need 0.5)",
+   "gates": [
+    {
+     "name": "RERUN",
+     "ok": true,
+     "detail": "Sharpe 0.267 vs logged 0.267"
+    },
+    {
+     "name": "UNSEEN",
+     "ok": false,
+     "detail": "Sharpe 0.29 on locked 30% (need 0.5)"
+    },
+    {
+     "name": "LUCK",
+     "ok": false,
+     "detail": "t 1.18 (need 3.02 after 20 ideas)"
+    },
+    {
+     "name": "DEFLATED",
+     "ok": false,
+     "detail": "0.04 (need 0.95)"
+    },
+    {
+     "name": "COSTS",
+     "ok": true,
+     "detail": "+5.5% of capital at 2x costs"
+    },
+    {
+     "name": "SIZE",
+     "ok": true,
+     "detail": "237 trades, halves +4.0% / +1.5%"
+    }
+   ]
   },
   {
    "market": "USO",
@@ -1373,19 +1533,19 @@
   {
    "name": "analyst",
    "spec": "23:00",
-   "last": "2026-12-30T12:51:46+00:00",
+   "last": "2026-12-31T02:58:20+00:00",
    "failed": false
   },
   {
    "name": "quant",
    "spec": "00:30",
-   "last": "2026-12-30T12:51:48+00:00",
+   "last": "2026-12-31T02:58:23+00:00",
    "failed": false
   },
   {
    "name": "skeptic",
    "spec": "02:30",
-   "last": "2026-12-30T12:51:52+00:00",
+   "last": "2026-12-31T02:58:26+00:00",
    "failed": false
   },
   {
@@ -1403,7 +1563,7 @@
   {
    "name": "auditor",
    "spec": "every 4h",
-   "last": "2026-12-30T22:21:40+00:00",
+   "last": "2026-12-31T02:58:20+00:00",
    "failed": false
   },
   {

@@ -1,6 +1,8 @@
 {
- "time": "2026-12-30T22:21:40+00:00",
- "issues": [],
+ "time": "2026-12-31T02:58:20+00:00",
+ "issues": [
+  "quant missed its Thu 00:30 UTC run"
+ ],
  "kill": false,
  "equity": 10000.0
 }

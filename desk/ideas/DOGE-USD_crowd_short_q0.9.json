@@ -1,0 +1,15 @@
+{
+ "idea": "DOGE-USD:crowd_short:q0.9",
+ "MARKET": "DOGE-USD, daily bars",
+ "RULE": "short the perp when 7-day funding is above its 1-year 0.9 quantile, cover below the median; stop 3 ATR",
+ "WHO_PAYS": "crowded side: leveraged longs paying funding to stay in",
+ "DATA": {
+  "source": "Yahoo v8 chart DOGE-USD",
+  "time": "2026-12-30T22:22:14+00:00",
+  "known_to": "2025-01-18"
+ },
+ "COSTS": {
+  "round_trip_bps": 34.0,
+  "gross_edge_bps": 222.2
+ }
+}

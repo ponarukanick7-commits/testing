@@ -1,0 +1,15 @@
+{
+ "idea": "SOL-USD:crowd_short:q0.9",
+ "MARKET": "SOL-USD, daily bars",
+ "RULE": "short the perp when 7-day funding is above its 1-year 0.9 quantile, cover below the median; stop 3 ATR",
+ "WHO_PAYS": "crowded side: leveraged longs paying funding to stay in",
+ "DATA": {
+  "source": "Yahoo v8 chart SOL-USD",
+  "time": "2026-12-30T22:21:57+00:00",
+  "known_to": "2025-02-07"
+ },
+ "COSTS": {
+  "round_trip_bps": 34.0,
+  "gross_edge_bps": 326.2
+ }
+}
