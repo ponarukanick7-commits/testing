@@ -16,7 +16,7 @@ python trading_desk kill      # write desk/KILL: no new trades
 python -m pytest trading_desk/tests
 ```
 
-To run with your computer off, merge to `main`. `.github/workflows/trading-desk.yml` then wakes hourly, runs what is due and
+To run with your computer off, merge to `main`. `.github/workflows/trading-desk.yml` then asks to wake every 15 minutes (GitHub may delay or skip some), runs what is due and
 commits results to the `desk-state` branch. That branch is as public as the repository. To stop it under GitHub Actions,
 disable the workflow, or add a file `desk/KILL` on `desk-state`.
 
@@ -32,7 +32,7 @@ serves the page at `/trading_desk/dashboard.html`, where it loads the newest `de
 | 00:30 | QUANT | backtests on the oldest 70% at double costs | `trials.csv` |
 | 02:30 | SKEPTIC | re-downloads prices, opens the locked 30% once, runs six gates | `ledger.csv` |
 | 05:30 | RISK | sizes each PASS from `risk.yaml` | `book.json` |
-| hourly | EXECUTOR | fills paper orders, runs stops, logs planned vs filled | `journal.jsonl` |
+| every wake-up | EXECUTOR | fills paper orders, runs stops, logs planned vs filled | `journal.jsonl` |
 | 07:00 | CHIEF | one brief | `briefs/` |
 | every 4 h | AUDITOR | missed runs, cash against journal, limit changes; writes `KILL` | `health.json` |
 | Sunday 12:00 | lesson | one proposal from the week's fills; changes nothing itself | `lessons.jsonl` |
