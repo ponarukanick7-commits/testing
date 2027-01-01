@@ -1,0 +1,15 @@
+{
+ "idea": "ETH-USD:trend:n20",
+ "MARKET": "ETH-USD, daily bars",
+ "RULE": "buy when the close is above its 20-day average, sell when it is below; stop 3 ATR",
+ "WHO_PAYS": "late reader: investors who react slowly to a move and buy after it",
+ "DATA": {
+  "source": "Yahoo v8 chart ETH-USD",
+  "time": "2027-01-01T00:53:57+00:00",
+  "known_to": "2024-04-02"
+ },
+ "COSTS": {
+  "round_trip_bps": 30.0,
+  "gross_edge_bps": 494.5
+ }
+}

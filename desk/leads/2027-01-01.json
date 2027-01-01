@@ -1,0 +1,368 @@
+{
+ "time": "2027-01-01T00:54:12+00:00",
+ "untested": 138,
+ "markets": {
+  "BTC-USD": {
+   "price": 49152.03,
+   "price_time": "2027-01-01T00:53:46+00:00",
+   "last_bar": "2026-12-30",
+   "source": "Yahoo v8 chart BTC-USD",
+   "ret_1d": 0.0396627714559985,
+   "ret_20d": 0.06531131376517996,
+   "ret_1y": -0.43528069520278945,
+   "vol_ann": 0.7212220843359753,
+   "vs_200d": -0.2666895141520931,
+   "volume_ratio": 0.5704355837377973,
+   "funding_7d_ann": 0.06797041717011311,
+   "funding_pctile_1y": 0.8273972602739726,
+   "funding_date": "2026-12-30",
+   "funding_estimated": true,
+   "oi_7d": null,
+   "news": {
+    "title": "Strategy's Real Risk: Even 1.5x Bitcoin Swings Since 2024",
+    "source": "https://finance.yahoo.com/markets/crypto/articles/strategys-real-risk-even-1-163004836.html",
+    "time": "2026-12-31T16:30:04+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "ETH-USD": {
+   "price": 1591.92,
+   "price_time": "2027-01-01T00:53:50+00:00",
+   "last_bar": "2026-12-30",
+   "source": "Yahoo v8 chart ETH-USD",
+   "ret_1d": 0.03796657048720964,
+   "ret_20d": 0.10116643839871808,
+   "ret_1y": -0.46336814389508507,
+   "vol_ann": 0.7197377402880049,
+   "vs_200d": -0.21572268739163314,
+   "volume_ratio": 0.5543945326838419,
+   "funding_7d_ann": 0.05227070311751314,
+   "funding_pctile_1y": 0.7424657534246575,
+   "funding_date": "2026-12-30",
+   "funding_estimated": true,
+   "oi_7d": null,
+   "news": {
+    "title": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027",
+    "source": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-26-221603448.html",
+    "time": "2026-12-26T22:16:03+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "SOL-USD": {
+   "price": 59.85,
+   "price_time": "2027-01-01T00:53:47+00:00",
+   "last_bar": "2026-12-30",
+   "source": "Yahoo v8 chart SOL-USD",
+   "ret_1d": 0.018333171810992255,
+   "ret_20d": 0.04296289217293592,
+   "ret_1y": -0.5168079715185309,
+   "vol_ann": 0.7462793237406588,
+   "vs_200d": -0.2881669569372839,
+   "volume_ratio": 0.47372288684517705,
+   "funding_7d_ann": 0.05419735347877212,
+   "funding_pctile_1y": 0.8246575342465754,
+   "funding_date": "2026-12-30",
+   "funding_estimated": true,
+   "oi_7d": null,
+   "news": {
+    "title": "XRP or Solana: Which Has Benefited More From ETF Demand Since Launch?",
+    "source": "https://finance.yahoo.com/markets/crypto/articles/xrp-solana-benefited-more-etf-165339709.html",
+    "time": "2026-12-26T16:53:39+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "XRP-USD": {
+   "price": 0.7393,
+   "price_time": "2027-01-01T00:53:53+00:00",
+   "last_bar": "2026-12-30",
+   "source": "Yahoo v8 chart XRP-USD",
+   "ret_1d": 0.009926936734039993,
+   "ret_20d": -0.030202719725551552,
+   "ret_1y": -0.5964161841921938,
+   "vol_ann": 0.6868271164725768,
+   "vs_200d": -0.33968786920075633,
+   "volume_ratio": 0.48990447474035204,
+   "funding_7d_ann": 0.07097945308837006,
+   "funding_pctile_1y": 0.9013698630136986,
+   "funding_date": "2026-12-30",
+   "funding_estimated": true,
+   "oi_7d": null,
+   "news": {
+    "title": "Gemini Predicts How Much of XRP\u2019s Lost Value It Could Recover by 2028",
+    "source": "https://finance.yahoo.com/markets/crypto/articles/gemini-predicts-much-xrp-lost-195153933.html",
+    "time": "2026-12-31T19:51:53+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "BNB-USD": {
+   "price": 462.2,
+   "price_time": "2027-01-01T00:53:44+00:00",
+   "last_bar": "2026-12-30",
+   "source": "Yahoo v8 chart BNB-USD",
+   "ret_1d": 0.015013962839033113,
+   "ret_20d": 0.052512931755794856,
+   "ret_1y": -0.46157447257000905,
+   "vol_ann": 0.6846522602103287,
+   "vs_200d": -0.258799741243088,
+   "volume_ratio": 0.5602348500223504,
+   "funding_7d_ann": 0.05004723809242254,
+   "funding_pctile_1y": 0.7780821917808219,
+   "funding_date": "2026-12-30",
+   "funding_estimated": true,
+   "oi_7d": null,
+   "news": {
+    "title": "CZ's YZi Labs Buys Nearly 483,000 BNB Standard Shares, SEC Filing Shows",
+    "source": "https://finance.yahoo.com/markets/stocks/articles/czs-yzi-labs-buys-nearly-014500358.html",
+    "time": "2026-12-29T01:45:00+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "DOGE-USD": {
+   "price": 0.04601,
+   "price_time": "2027-01-01T00:53:28+00:00",
+   "last_bar": "2026-12-30",
+   "source": "Yahoo v8 chart DOGE-USD",
+   "ret_1d": 0.01678491782798619,
+   "ret_20d": 0.002046400320690145,
+   "ret_1y": -0.618676796110197,
+   "vol_ann": 0.7959186907761682,
+   "vs_200d": -0.3564757702141035,
+   "volume_ratio": 0.5972758856060428,
+   "funding_7d_ann": 0.07900787617797746,
+   "funding_pctile_1y": 0.8904109589041096,
+   "funding_date": "2026-12-30",
+   "funding_estimated": true,
+   "oi_7d": null,
+   "news": "NOT VERIFIED",
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "SPY": {
+   "price": 723.41,
+   "price_time": "2026-12-31T21:00:00+00:00",
+   "last_bar": "2026-12-31",
+   "source": "Yahoo v8 chart SPY",
+   "ret_1d": -0.008497707448512748,
+   "ret_20d": -0.01771850375053574,
+   "ret_1y": 0.06466757829661973,
+   "vol_ann": 0.2264246104476148,
+   "vs_200d": -0.01482322427891225,
+   "volume_ratio": 0.8248564135151297,
+   "news": {
+    "title": "Roth Conversions: Your Tax Bracket Is Only A Start",
+    "source": "https://finance.yahoo.com/markets/options/articles/roth-conversions-tax-bracket-only-201506739.html",
+    "time": "2026-12-31T20:15:06+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "QQQ": {
+   "price": 662.52,
+   "price_time": "2026-12-31T21:00:00+00:00",
+   "last_bar": "2026-12-31",
+   "source": "Yahoo v8 chart QQQ",
+   "ret_1d": -0.01061778190899132,
+   "ret_20d": -0.0038780444539394665,
+   "ret_1y": 0.0750795757097833,
+   "vol_ann": 0.34245078534260176,
+   "vs_200d": -0.037237187526346305,
+   "volume_ratio": 0.564828832141355,
+   "news": {
+    "title": "Trump Signs 15-Year U.S. Ban on Chinese Cars, yet BYD and NIO Stocks Show Little Stress",
+    "source": "https://finance.yahoo.com/markets/stocks/articles/trump-signs-15-u-ban-190649589.html",
+    "time": "2026-12-31T19:06:49+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "IWM": {
+   "price": 259.94,
+   "price_time": "2026-12-31T21:00:00+00:00",
+   "last_bar": "2026-12-31",
+   "source": "Yahoo v8 chart IWM",
+   "ret_1d": -0.009563763188721097,
+   "ret_20d": -0.05768024683012929,
+   "ret_1y": 0.059407479297297394,
+   "vol_ann": 0.2266286134193696,
+   "vs_200d": -0.06822401474911532,
+   "volume_ratio": 0.6624286827267253,
+   "news": {
+    "title": "Russell 2000 Today: What Small-Cap Investors Need to Know This Morning",
+    "source": "https://finance.yahoo.com/markets/stocks/articles/russell-2000-today-small-cap-150448592.html",
+    "time": "2026-12-31T15:04:48+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "EEM": {
+   "price": 56.42,
+   "price_time": "2026-12-31T21:00:00+00:00",
+   "last_bar": "2026-12-31",
+   "source": "Yahoo v8 chart EEM",
+   "ret_1d": 0.0008869831117250815,
+   "ret_20d": -0.04582357286401362,
+   "ret_1y": 0.04791898280291207,
+   "vol_ann": 0.32988448477763754,
+   "vs_200d": -0.0992986815974437,
+   "volume_ratio": 0.6085943740365513,
+   "news": {
+    "title": "3 ETFs For Owning Samsung As Chip Rules Reshape Risk",
+    "source": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-owning-samsung-chip-190952455.html",
+    "time": "2026-12-22T19:09:52+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "TLT": {
+   "price": 77.79,
+   "price_time": "2026-12-31T21:00:00+00:00",
+   "last_bar": "2026-12-31",
+   "source": "Yahoo v8 chart TLT",
+   "ret_1d": -0.017430810727987023,
+   "ret_20d": -0.02122819597916148,
+   "ret_1y": -0.0724378963777913,
+   "vol_ann": 0.11560452413340794,
+   "vs_200d": -0.043163216516316494,
+   "volume_ratio": 0.7650403262607105,
+   "news": {
+    "title": "How High Could Interest Rates Go In 2027?",
+    "source": "https://finance.yahoo.com/economy/policy/articles/high-could-interest-rates-2027-121526439.html",
+    "time": "2026-12-31T12:15:26+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "GLD": {
+   "price": 326.88,
+   "price_time": "2026-12-31T21:00:00+00:00",
+   "last_bar": "2026-12-31",
+   "source": "Yahoo v8 chart GLD",
+   "ret_1d": 0.014430666722354601,
+   "ret_20d": -0.025431557455543152,
+   "ret_1y": -0.18052597739026177,
+   "vol_ann": 0.26670970311543535,
+   "vs_200d": -0.157212104113006,
+   "volume_ratio": 0.6253909391713656,
+   "news": "NOT VERIFIED",
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "SLV": {
+   "price": 38.03,
+   "price_time": "2026-12-31T21:00:00+00:00",
+   "last_bar": "2026-12-31",
+   "source": "Yahoo v8 chart SLV",
+   "ret_1d": 0.04420649893728945,
+   "ret_20d": -0.05515530983113359,
+   "ret_1y": -0.44868082156342415,
+   "vol_ann": 0.4897375835617539,
+   "vs_200d": -0.32267569301933685,
+   "volume_ratio": 0.7662232416932618,
+   "news": "NOT VERIFIED",
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "USO": {
+   "price": 136.25,
+   "price_time": "2026-12-31T21:00:00+00:00",
+   "last_bar": "2026-12-31",
+   "source": "Yahoo v8 chart USO",
+   "ret_1d": 0.045583627908022395,
+   "ret_20d": -0.0633164188695804,
+   "ret_1y": 0.9536851759897018,
+   "vol_ann": 0.4284300479973534,
+   "vs_200d": 0.006751700077199052,
+   "volume_ratio": 0.6471031686764752,
+   "news": {
+    "title": "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins",
+    "source": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-31-231946687.html",
+    "time": "2026-12-31T23:19:46+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  }
+ },
+ "leads": [
+  {
+   "idea": "TLT:dip:n3",
+   "market": "TLT",
+   "family": "dip",
+   "heat": 1.893,
+   "source": "Yahoo v8 chart TLT",
+   "time": "2027-01-01T00:54:10+00:00",
+   "remaining": 2
+  },
+  {
+   "idea": "TLT:shock:k2.0",
+   "market": "TLT",
+   "family": "shock",
+   "heat": 1.207,
+   "source": "Yahoo v8 chart TLT",
+   "time": "2027-01-01T00:54:10+00:00",
+   "remaining": 2
+  },
+  {
+   "idea": "IWM:dip:n3",
+   "market": "IWM",
+   "family": "dip",
+   "heat": 1.116,
+   "source": "Yahoo v8 chart IWM",
+   "time": "2027-01-01T00:54:09+00:00",
+   "remaining": 2
+  },
+  {
+   "idea": "USO:month_turn:days3",
+   "market": "USO",
+   "family": "month_turn",
+   "heat": 1.0,
+   "source": "Yahoo v8 chart USO",
+   "time": "2027-01-01T00:54:12+00:00",
+   "remaining": 1
+  },
+  {
+   "idea": "ETH-USD:crowd_short:q0.8",
+   "market": "ETH-USD",
+   "family": "crowd_short",
+   "heat": 0.97,
+   "source": "Yahoo v8 chart ETH-USD",
+   "time": "2027-01-01T00:53:57+00:00",
+   "remaining": 2
+  },
+  {
+   "idea": "SPY:dip:n3",
+   "market": "SPY",
+   "family": "dip",
+   "heat": 0.84,
+   "source": "Yahoo v8 chart SPY",
+   "time": "2027-01-01T00:54:07+00:00",
+   "remaining": 2
+  },
+  {
+   "idea": "QQQ:dip:n3",
+   "market": "QQQ",
+   "family": "dip",
+   "heat": 0.645,
+   "source": "Yahoo v8 chart QQQ",
+   "time": "2027-01-01T00:54:08+00:00",
+   "remaining": 2
+  },
+  {
+   "idea": "ETH-USD:trend:n20",
+   "market": "ETH-USD",
+   "family": "trend",
+   "heat": 0.572,
+   "source": "Yahoo v8 chart ETH-USD",
+   "time": "2027-01-01T00:53:57+00:00",
+   "remaining": 3
+  },
+  {
+   "idea": "IWM:shock:k2.0",
+   "market": "IWM",
+   "family": "shock",
+   "heat": 0.547,
+   "source": "Yahoo v8 chart IWM",
+   "time": "2027-01-01T00:54:09+00:00",
+   "remaining": 2
+  },
+  {
+   "idea": "GLD:shock:k2.0",
+   "market": "GLD",
+   "family": "shock",
+   "heat": 0.436,
+   "source": "Yahoo v8 chart GLD",
+   "time": "2027-01-01T00:54:10+00:00",
+   "remaining": 2
+  }
+ ]
+}

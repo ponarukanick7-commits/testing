@@ -1,0 +1,15 @@
+{
+ "idea": "USO:month_turn:days3",
+ "MARKET": "USO, daily bars",
+ "RULE": "hold the last session of the month and the first 3 of the next; stop 3 ATR",
+ "WHO_PAYS": "calendar flow: pensions and funds that must invest on set dates",
+ "DATA": {
+  "source": "Yahoo v8 chart USO",
+  "time": "2027-01-01T00:54:12+00:00",
+  "known_to": "2020-10-07"
+ },
+ "COSTS": {
+  "round_trip_bps": 12.0,
+  "gross_edge_bps": 51.1
+ }
+}

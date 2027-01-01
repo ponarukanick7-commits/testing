@@ -30,3 +30,19 @@
 {"time": "2026-12-31T02:58:25+00:00", "idea": "GLD:month_turn:days3", "evidence": "LUCK: t 1.12 (need 3.02 after 20 ideas)", "owner": "CHIEF", "next": "logged forever"}
 {"time": "2026-12-31T02:58:25+00:00", "idea": "SLV:month_turn:days3", "evidence": "UNSEEN: Sharpe 0.29 on locked 30% (need 0.5)", "owner": "CHIEF", "next": "logged forever"}
 {"time": "2026-12-31T02:58:26+00:00", "idea": "SOL-USD:crowd_short:q0.9", "evidence": "LUCK: t 1.24 (need 3.02 after 20 ideas)", "owner": "CHIEF", "next": "logged forever"}
+{"time": "2027-01-01T00:53:53+00:00", "idea": "night plan", "evidence": "14 markets in config.yaml", "owner": "SCOUT", "next": "find at most 10 leads"}
+{"time": "2027-01-01T00:54:12+00:00", "idea": "10 leads", "evidence": "leads/2027-01-01.json", "owner": "ANALYST", "next": "one card per lead"}
+{"time": "2027-01-01T00:54:12+00:00", "idea": "TLT:dip:n3", "evidence": "gross 37 bps vs cost 8 bps", "owner": "QUANT", "next": "backtest at 2x costs"}
+{"time": "2027-01-01T00:54:12+00:00", "idea": "TLT:shock:k2.0", "evidence": "gross 19 bps vs cost 8 bps", "owner": "QUANT", "next": "backtest at 2x costs"}
+{"time": "2027-01-01T00:54:12+00:00", "idea": "IWM:dip:n3", "evidence": "gross 35 bps vs cost 8 bps", "owner": "QUANT", "next": "backtest at 2x costs"}
+{"time": "2027-01-01T00:54:12+00:00", "idea": "USO:month_turn:days3", "evidence": "gross 51 bps vs cost 12 bps", "owner": "QUANT", "next": "backtest at 2x costs"}
+{"time": "2027-01-01T00:54:13+00:00", "idea": "SPY:dip:n3", "evidence": "gross 29 bps vs cost 6 bps", "owner": "QUANT", "next": "backtest at 2x costs"}
+{"time": "2027-01-01T00:54:13+00:00", "idea": "ETH-USD:trend:n20", "evidence": "gross 495 bps vs cost 30 bps", "owner": "QUANT", "next": "backtest at 2x costs"}
+{"time": "2027-01-01T00:54:13+00:00", "idea": "IWM:shock:k2.0", "evidence": "gross 59 bps vs cost 8 bps", "owner": "QUANT", "next": "backtest at 2x costs"}
+{"time": "2027-01-01T00:54:13+00:00", "idea": "ETH-USD:trend:n20", "evidence": "trials.csv: train Sharpe 1.03, 113 trades", "owner": "SKEPTIC", "next": "six gates"}
+{"time": "2027-01-01T00:54:13+00:00", "idea": "IWM:dip:n3", "evidence": "trials.csv: train Sharpe 0.28, 122 trades", "owner": "SKEPTIC", "next": "six gates"}
+{"time": "2027-01-01T00:54:13+00:00", "idea": "IWM:shock:k2.0", "evidence": "trials.csv: train Sharpe 0.18, 105 trades", "owner": "SKEPTIC", "next": "six gates"}
+{"time": "2027-01-01T00:54:13+00:00", "idea": "SPY:dip:n3", "evidence": "trials.csv: train Sharpe 0.32, 133 trades", "owner": "SKEPTIC", "next": "six gates"}
+{"time": "2027-01-01T00:54:13+00:00", "idea": "TLT:dip:n3", "evidence": "trials.csv: train Sharpe 0.30, 143 trades", "owner": "SKEPTIC", "next": "six gates"}
+{"time": "2027-01-01T00:54:13+00:00", "idea": "TLT:shock:k2.0", "evidence": "trials.csv: train Sharpe -0.03, 86 trades", "owner": "SKEPTIC", "next": "six gates"}
+{"time": "2027-01-01T00:54:13+00:00", "idea": "USO:month_turn:days3", "evidence": "trials.csv: train Sharpe -0.26, 166 trades", "owner": "SKEPTIC", "next": "six gates"}
