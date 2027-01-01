@@ -3,7 +3,7 @@
 name: trading-desk
 on:
   schedule:
-    - cron: "35 * * * *"     # hourly; the desk works out which routines are due
+    - cron: "7,22,37,52 * * * *"   # GitHub skips many starts, so ask often; the desk runs only what is due
   workflow_dispatch:
 permissions:
   contents: write
