@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:54:13+00:00",
+ "updated": "2027-01-01T15:22:02+00:00",
  "read": "2027-01-01T00:54:12+00:00",
  "runner": "github",
  "kill": null,
@@ -45,6 +45,10 @@
   },
   {
    "time": "2027-01-01T00:54:13+00:00",
+   "equity": "10000.0"
+  },
+  {
+   "time": "2027-01-01T15:22:02+00:00",
    "equity": "10000.0"
   }
  ],
@@ -137,7 +141,41 @@
    "market": "ETH-USD",
    "family": "trend",
    "variant": 20,
-   "verdict": null
+   "verdict": "KILL",
+   "time": "2027-01-01T15:22:01+00:00",
+   "reason": "UNSEEN: Sharpe 0.20 on locked 30% (need 0.5)",
+   "gates": [
+    {
+     "name": "RERUN",
+     "ok": true,
+     "detail": "Sharpe 1.031 vs logged 1.031"
+    },
+    {
+     "name": "UNSEEN",
+     "ok": false,
+     "detail": "Sharpe 0.20 on locked 30% (need 0.5)"
+    },
+    {
+     "name": "LUCK",
+     "ok": false,
+     "detail": "t 2.37 (need 3.14 after 30 ideas)"
+    },
+    {
+     "name": "DEFLATED",
+     "ok": false,
+     "detail": "0.31 (need 0.95)"
+    },
+    {
+     "name": "COSTS",
+     "ok": true,
+     "detail": "+19.0% of capital at 2x costs"
+    },
+    {
+     "name": "SIZE",
+     "ok": true,
+     "detail": "162 trades, halves +14.5% / +4.5%"
+    }
+   ]
   },
   {
    "market": "ETH-USD",
@@ -714,7 +752,41 @@
    "market": "SPY",
    "family": "dip",
    "variant": 3,
-   "verdict": null
+   "verdict": "KILL",
+   "time": "2027-01-01T15:22:02+00:00",
+   "reason": "LUCK: t 2.29 (need 3.14 after 30 ideas)",
+   "gates": [
+    {
+     "name": "RERUN",
+     "ok": true,
+     "detail": "Sharpe 0.317 vs logged 0.317"
+    },
+    {
+     "name": "UNSEEN",
+     "ok": true,
+     "detail": "Sharpe 0.76 on locked 30% (need 0.5)"
+    },
+    {
+     "name": "LUCK",
+     "ok": false,
+     "detail": "t 2.29 (need 3.14 after 30 ideas)"
+    },
+    {
+     "name": "DEFLATED",
+     "ok": false,
+     "detail": "0.04 (need 0.95)"
+    },
+    {
+     "name": "COSTS",
+     "ok": true,
+     "detail": "+8.5% of capital at 2x costs"
+    },
+    {
+     "name": "SIZE",
+     "ok": true,
+     "detail": "207 trades, halves +3.0% / +5.6%"
+    }
+   ]
   },
   {
    "market": "SPY",
@@ -905,7 +977,41 @@
    "market": "IWM",
    "family": "dip",
    "variant": 3,
-   "verdict": null
+   "verdict": "KILL",
+   "time": "2027-01-01T15:22:02+00:00",
+   "reason": "UNSEEN: Sharpe 0.17 on locked 30% (need 0.5)",
+   "gates": [
+    {
+     "name": "RERUN",
+     "ok": true,
+     "detail": "Sharpe 0.282 vs logged 0.282"
+    },
+    {
+     "name": "UNSEEN",
+     "ok": false,
+     "detail": "Sharpe 0.17 on locked 30% (need 0.5)"
+    },
+    {
+     "name": "LUCK",
+     "ok": false,
+     "detail": "t 1.31 (need 3.14 after 30 ideas)"
+    },
+    {
+     "name": "DEFLATED",
+     "ok": false,
+     "detail": "0.00 (need 0.95)"
+    },
+    {
+     "name": "COSTS",
+     "ok": true,
+     "detail": "+3.9% of capital at 2x costs"
+    },
+    {
+     "name": "SIZE",
+     "ok": true,
+     "detail": "179 trades, halves +2.7% / +1.2%"
+    }
+   ]
   },
   {
    "market": "IWM",
@@ -917,7 +1023,41 @@
    "market": "IWM",
    "family": "shock",
    "variant": 2.0,
-   "verdict": null
+   "verdict": "KILL",
+   "time": "2027-01-01T15:22:02+00:00",
+   "reason": "UNSEEN: Sharpe -0.59 on locked 30% (need 0.5)",
+   "gates": [
+    {
+     "name": "RERUN",
+     "ok": true,
+     "detail": "Sharpe 0.180 vs logged 0.180"
+    },
+    {
+     "name": "UNSEEN",
+     "ok": false,
+     "detail": "Sharpe -0.59 on locked 30% (need 0.5)"
+    },
+    {
+     "name": "LUCK",
+     "ok": false,
+     "detail": "t -0.12 (need 3.14 after 30 ideas)"
+    },
+    {
+     "name": "DEFLATED",
+     "ok": false,
+     "detail": "0.00 (need 0.95)"
+    },
+    {
+     "name": "COSTS",
+     "ok": false,
+     "detail": "-0.4% of capital at 2x costs"
+    },
+    {
+     "name": "SIZE",
+     "ok": false,
+     "detail": "139 trades, halves +4.5% / -4.9%"
+    }
+   ]
   },
   {
    "market": "IWM",
@@ -1062,7 +1202,41 @@
    "market": "TLT",
    "family": "dip",
    "variant": 3,
-   "verdict": null
+   "verdict": "KILL",
+   "time": "2027-01-01T15:22:02+00:00",
+   "reason": "UNSEEN: Sharpe 0.18 on locked 30% (need 0.5)",
+   "gates": [
+    {
+     "name": "RERUN",
+     "ok": true,
+     "detail": "Sharpe 0.302 vs logged 0.302"
+    },
+    {
+     "name": "UNSEEN",
+     "ok": false,
+     "detail": "Sharpe 0.18 on locked 30% (need 0.5)"
+    },
+    {
+     "name": "LUCK",
+     "ok": false,
+     "detail": "t 1.34 (need 3.14 after 30 ideas)"
+    },
+    {
+     "name": "DEFLATED",
+     "ok": false,
+     "detail": "0.00 (need 0.95)"
+    },
+    {
+     "name": "COSTS",
+     "ok": true,
+     "detail": "+3.8% of capital at 2x costs"
+    },
+    {
+     "name": "SIZE",
+     "ok": false,
+     "detail": "171 trades, halves +3.9% / -0.1%"
+    }
+   ]
   },
   {
    "market": "TLT",
@@ -1074,7 +1248,41 @@
    "market": "TLT",
    "family": "shock",
    "variant": 2.0,
-   "verdict": null
+   "verdict": "KILL",
+   "time": "2027-01-01T15:22:02+00:00",
+   "reason": "UNSEEN: Sharpe -0.38 on locked 30% (need 0.5)",
+   "gates": [
+    {
+     "name": "RERUN",
+     "ok": true,
+     "detail": "Sharpe -0.031 vs logged -0.031"
+    },
+    {
+     "name": "UNSEEN",
+     "ok": false,
+     "detail": "Sharpe -0.38 on locked 30% (need 0.5)"
+    },
+    {
+     "name": "LUCK",
+     "ok": false,
+     "detail": "t -0.73 (need 3.14 after 30 ideas)"
+    },
+    {
+     "name": "DEFLATED",
+     "ok": false,
+     "detail": "0.00 (need 0.95)"
+    },
+    {
+     "name": "COSTS",
+     "ok": false,
+     "detail": "-2.3% of capital at 2x costs"
+    },
+    {
+     "name": "SIZE",
+     "ok": false,
+     "detail": "128 trades, halves +1.4% / -3.7%"
+    }
+   ]
   },
   {
    "market": "TLT",
@@ -1343,7 +1551,41 @@
    "market": "USO",
    "family": "month_turn",
    "variant": 3,
-   "verdict": null
+   "verdict": "KILL",
+   "time": "2027-01-01T15:22:02+00:00",
+   "reason": "UNSEEN: Sharpe -0.37 on locked 30% (need 0.5)",
+   "gates": [
+    {
+     "name": "RERUN",
+     "ok": true,
+     "detail": "Sharpe -0.260 vs logged -0.260"
+    },
+    {
+     "name": "UNSEEN",
+     "ok": false,
+     "detail": "Sharpe -0.37 on locked 30% (need 0.5)"
+    },
+    {
+     "name": "LUCK",
+     "ok": false,
+     "detail": "t -1.29 (need 3.14 after 30 ideas)"
+    },
+    {
+     "name": "DEFLATED",
+     "ok": false,
+     "detail": "0.00 (need 0.95)"
+    },
+    {
+     "name": "COSTS",
+     "ok": false,
+     "detail": "-5.8% of capital at 2x costs"
+    },
+    {
+     "name": "SIZE",
+     "ok": false,
+     "detail": "237 trades, halves -3.3% / -2.5%"
+    }
+   ]
   }
  ],
  "markets": {
@@ -1560,25 +1802,25 @@
   {
    "name": "skeptic",
    "spec": "02:30",
-   "last": "2026-12-31T02:58:26+00:00",
+   "last": "2027-01-01T15:22:02+00:00",
    "failed": false
   },
   {
    "name": "risk",
    "spec": "05:30",
-   "last": "2026-12-31T11:28:13+00:00",
+   "last": "2027-01-01T15:22:02+00:00",
    "failed": false
   },
   {
    "name": "chief",
    "spec": "07:00",
-   "last": "2026-12-31T11:28:13+00:00",
+   "last": "2027-01-01T15:22:02+00:00",
    "failed": false
   },
   {
    "name": "auditor",
    "spec": "every 4h",
-   "last": "2027-01-01T00:54:13+00:00",
+   "last": "2027-01-01T15:22:02+00:00",
    "failed": false
   },
   {
