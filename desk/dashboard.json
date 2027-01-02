@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T21:46:14+00:00",
- "read": "2027-01-01T00:54:12+00:00",
+ "updated": "2027-01-02T02:17:54+00:00",
+ "read": "2027-01-02T02:17:53+00:00",
  "runner": "github",
  "kill": null,
  "issues": [],
@@ -53,6 +53,10 @@
   },
   {
    "time": "2027-01-01T21:46:14+00:00",
+   "equity": "10000.0"
+  },
+  {
+   "time": "2027-01-02T02:17:54+00:00",
    "equity": "10000.0"
   }
  ],
@@ -242,7 +246,10 @@
    "market": "ETH-USD",
    "family": "crowd_short",
    "variant": 0.9,
-   "verdict": null
+   "verdict": "DROPPED",
+   "time": "2027-01-02T02:17:54+00:00",
+   "reason": "edge -763 bps a trade does not beat 30 bps round-trip cost",
+   "gates": []
   },
   {
    "market": "ETH-USD",
@@ -1361,7 +1368,10 @@
    "market": "GLD",
    "family": "shock",
    "variant": 2.5,
-   "verdict": null
+   "verdict": "DROPPED",
+   "time": "2027-01-02T02:17:54+00:00",
+   "reason": "edge -69 bps a trade does not beat 8 bps round-trip cost",
+   "gates": []
   },
   {
    "market": "GLD",
@@ -1594,29 +1604,29 @@
  ],
  "markets": {
   "BTC-USD": {
-   "price": 49152.03,
-   "price_time": "2027-01-01T00:53:46+00:00",
-   "last_bar": "2026-12-30",
-   "ret_1d": 0.0396627714559985,
-   "ret_20d": 0.06531131376517996,
-   "ret_1y": -0.43528069520278945,
-   "vs_200d": -0.2666895141520931,
-   "funding_7d_ann": 0.06797041717011311,
+   "price": 47210.13,
+   "price_time": "2027-01-02T02:17:36+00:00",
+   "last_bar": "2026-12-31",
+   "ret_1d": -0.012315533729969408,
+   "ret_20d": 0.050984860074674954,
+   "ret_1y": -0.43636329548893726,
+   "vs_200d": -0.27484813710624445,
+   "funding_7d_ann": 0.06646337142857141,
    "news": {
-    "title": "Strategy's Real Risk: Even 1.5x Bitcoin Swings Since 2024",
-    "source": "https://finance.yahoo.com/markets/crypto/articles/strategys-real-risk-even-1-163004836.html",
-    "time": "2026-12-31T16:30:04+00:00"
+    "title": "Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback?",
+    "source": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-jan-1-220509211.html",
+    "time": "2027-01-01T22:05:09+00:00"
    }
   },
   "ETH-USD": {
-   "price": 1591.92,
-   "price_time": "2027-01-01T00:53:50+00:00",
-   "last_bar": "2026-12-30",
-   "ret_1d": 0.03796657048720964,
-   "ret_20d": 0.10116643839871808,
-   "ret_1y": -0.46336814389508507,
-   "vs_200d": -0.21572268739163314,
-   "funding_7d_ann": 0.05227070311751314,
+   "price": 1547.74,
+   "price_time": "2027-01-02T02:17:38+00:00",
+   "last_bar": "2026-12-31",
+   "ret_1d": 0.0019143188076502504,
+   "ret_20d": 0.10284360489097844,
+   "ret_1y": -0.46154731026597084,
+   "vs_200d": -0.21397582994727682,
+   "funding_7d_ann": 0.047148092857142866,
    "news": {
     "title": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027",
     "source": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-26-221603448.html",
@@ -1624,14 +1634,14 @@
    }
   },
   "SOL-USD": {
-   "price": 59.85,
-   "price_time": "2027-01-01T00:53:47+00:00",
-   "last_bar": "2026-12-30",
-   "ret_1d": 0.018333171810992255,
-   "ret_20d": 0.04296289217293592,
-   "ret_1y": -0.5168079715185309,
-   "vs_200d": -0.2881669569372839,
-   "funding_7d_ann": 0.05419735347877212,
+   "price": 58.11,
+   "price_time": "2027-01-02T02:17:35+00:00",
+   "last_bar": "2026-12-31",
+   "ret_1d": -0.010011477744972908,
+   "ret_20d": 0.04344138486198701,
+   "ret_1y": -0.5199283200955503,
+   "vs_200d": -0.2948192789707844,
+   "funding_7d_ann": 0.0553423428571443,
    "news": {
     "title": "XRP or Solana: Which Has Benefited More From ETF Demand Since Launch?",
     "source": "https://finance.yahoo.com/markets/crypto/articles/xrp-solana-benefited-more-etf-165339709.html",
@@ -1639,14 +1649,14 @@
    }
   },
   "XRP-USD": {
-   "price": 0.7393,
-   "price_time": "2027-01-01T00:53:53+00:00",
-   "last_bar": "2026-12-30",
-   "ret_1d": 0.009926936734039993,
-   "ret_20d": -0.030202719725551552,
-   "ret_1y": -0.5964161841921938,
-   "vs_200d": -0.33968786920075633,
-   "funding_7d_ann": 0.07097945308837006,
+   "price": 0.7233,
+   "price_time": "2027-01-02T02:17:39+00:00",
+   "last_bar": "2026-12-31",
+   "ret_1d": -0.023530919063352584,
+   "ret_20d": -0.04599097212455738,
+   "ret_1y": -0.5983049550587335,
+   "vs_200d": -0.3539668079233299,
+   "funding_7d_ann": 0.07009929285714293,
    "news": {
     "title": "Gemini Predicts How Much of XRP\u2019s Lost Value It Could Recover by 2028",
     "source": "https://finance.yahoo.com/markets/crypto/articles/gemini-predicts-much-xrp-lost-195153933.html",
@@ -1654,14 +1664,14 @@
    }
   },
   "BNB-USD": {
-   "price": 462.2,
-   "price_time": "2027-01-01T00:53:44+00:00",
-   "last_bar": "2026-12-30",
-   "ret_1d": 0.015013962839033113,
-   "ret_20d": 0.052512931755794856,
-   "ret_1y": -0.46157447257000905,
-   "vs_200d": -0.258799741243088,
-   "funding_7d_ann": 0.05004723809242254,
+   "price": 448.62,
+   "price_time": "2027-01-02T02:17:42+00:00",
+   "last_bar": "2026-12-31",
+   "ret_1d": -0.0007082328828845741,
+   "ret_20d": 0.03948836044260573,
+   "ret_1y": -0.4636409278565322,
+   "vs_200d": -0.25841675449921264,
+   "funding_7d_ann": 0.05327122857142835,
    "news": {
     "title": "CZ's YZi Labs Buys Nearly 483,000 BNB Standard Shares, SEC Filing Shows",
     "source": "https://finance.yahoo.com/markets/stocks/articles/czs-yzi-labs-buys-nearly-014500358.html",
@@ -1669,15 +1679,19 @@
    }
   },
   "DOGE-USD": {
-   "price": 0.04601,
-   "price_time": "2027-01-01T00:53:28+00:00",
-   "last_bar": "2026-12-30",
-   "ret_1d": 0.01678491782798619,
-   "ret_20d": 0.002046400320690145,
-   "ret_1y": -0.618676796110197,
-   "vs_200d": -0.3564757702141035,
-   "funding_7d_ann": 0.07900787617797746,
-   "news": "NOT VERIFIED"
+   "price": 0.04392,
+   "price_time": "2027-01-02T02:17:41+00:00",
+   "last_bar": "2026-12-31",
+   "ret_1d": -0.01893298265562282,
+   "ret_20d": -0.024906972104351888,
+   "ret_1y": -0.6068170647224971,
+   "vs_200d": -0.3668112071877273,
+   "funding_7d_ann": 0.07940262142857145,
+   "news": {
+    "title": "Elon Musk\u2019s Grok Predicts Dogecoin\u2019s Price if Bitcoin Hits $100,000",
+    "source": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-grok-predicts-dogecoin-220208127.html",
+    "time": "2027-01-01T22:02:08+00:00"
+   }
   },
   "SPY": {
    "price": 723.41,
@@ -1686,11 +1700,11 @@
    "ret_1d": -0.008497707448512748,
    "ret_20d": -0.01771850375053574,
    "ret_1y": 0.06466757829661973,
-   "vs_200d": -0.01482322427891225,
+   "vs_200d": -0.014823222641138445,
    "news": {
-    "title": "Roth Conversions: Your Tax Bracket Is Only A Start",
-    "source": "https://finance.yahoo.com/markets/options/articles/roth-conversions-tax-bracket-only-201506739.html",
-    "time": "2026-12-31T20:15:06+00:00"
+    "title": "Laugh at the Shoes All You Want. $1,000 in Crocs a Decade Ago Is Now Worth More Than $17,000",
+    "source": "https://finance.yahoo.com/markets/stocks/articles/laugh-shoes-want-1-000-215540221.html",
+    "time": "2027-01-01T21:55:40+00:00"
    }
   },
   "QQQ": {
@@ -1700,11 +1714,11 @@
    "ret_1d": -0.01061778190899132,
    "ret_20d": -0.0038780444539394665,
    "ret_1y": 0.0750795757097833,
-   "vs_200d": -0.037237187526346305,
+   "vs_200d": -0.03723718966115852,
    "news": {
-    "title": "Trump Signs 15-Year U.S. Ban on Chinese Cars, yet BYD and NIO Stocks Show Little Stress",
-    "source": "https://finance.yahoo.com/markets/stocks/articles/trump-signs-15-u-ban-190649589.html",
-    "time": "2026-12-31T19:06:49+00:00"
+    "title": "Invesco QQQ's Unluckiest Buyers Waited Almost 15 Years to Break Even. Here's What $100 a Month Starting the Same Day Is Worth Now.",
+    "source": "https://finance.yahoo.com/markets/stocks/articles/invesco-qqqs-unluckiest-buyers-waited-234002830.html",
+    "time": "2027-01-01T23:40:02+00:00"
    }
   },
   "IWM": {
@@ -1714,7 +1728,7 @@
    "ret_1d": -0.009563763188721097,
    "ret_20d": -0.05768024683012929,
    "ret_1y": 0.059407479297297394,
-   "vs_200d": -0.06822401474911532,
+   "vs_200d": -0.06822402188418164,
    "news": {
     "title": "Russell 2000 Today: What Small-Cap Investors Need to Know This Morning",
     "source": "https://finance.yahoo.com/markets/stocks/articles/russell-2000-today-small-cap-150448592.html",
@@ -1728,7 +1742,7 @@
    "ret_1d": 0.0008869831117250815,
    "ret_20d": -0.04582357286401362,
    "ret_1y": 0.04791898280291207,
-   "vs_200d": -0.0992986815974437,
+   "vs_200d": -0.09929868187170132,
    "news": {
     "title": "3 ETFs For Owning Samsung As Chip Rules Reshape Risk",
     "source": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-owning-samsung-chip-190952455.html",
@@ -1742,11 +1756,11 @@
    "ret_1d": -0.017430810727987023,
    "ret_20d": -0.02122819597916148,
    "ret_1y": -0.0724378963777913,
-   "vs_200d": -0.043163216516316494,
+   "vs_200d": -0.04316322414871332,
    "news": {
-    "title": "How High Could Interest Rates Go In 2027?",
-    "source": "https://finance.yahoo.com/economy/policy/articles/high-could-interest-rates-2027-121526439.html",
-    "time": "2026-12-31T12:15:26+00:00"
+    "title": "The 10-Year Treasury Just Had Its Worst New Year\u2019s Eve Since Records Began in 1962",
+    "source": "https://finance.yahoo.com/markets/stocks/articles/10-treasury-just-had-worst-183252196.html",
+    "time": "2027-01-01T18:32:52+00:00"
    }
   },
   "GLD": {
@@ -1778,9 +1792,9 @@
    "ret_1y": 0.9536851759897018,
    "vs_200d": 0.006751700077199052,
    "news": {
-    "title": "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins",
-    "source": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-31-231946687.html",
-    "time": "2026-12-31T23:19:46+00:00"
+    "title": "US and Israel launch major new round of strikes on Iran, raising prospect of renewed market disruption",
+    "source": "https://finance.yahoo.com/economy/article/us-and-israel-launch-major-new-round-of-strikes-on-iran-raising-prospect-of-renewed-market-disruption-234021853.html",
+    "time": "2027-01-02T02:09:37+00:00"
    }
   }
  },
@@ -1788,19 +1802,19 @@
   {
    "name": "scout",
    "spec": "22:00",
-   "last": "2027-01-01T00:54:12+00:00",
+   "last": "2027-01-02T02:17:53+00:00",
    "failed": false
   },
   {
    "name": "analyst",
    "spec": "23:00",
-   "last": "2027-01-01T00:54:13+00:00",
+   "last": "2027-01-02T02:17:54+00:00",
    "failed": false
   },
   {
    "name": "quant",
    "spec": "00:30",
-   "last": "2027-01-01T00:54:13+00:00",
+   "last": "2027-01-02T02:17:54+00:00",
    "failed": false
   },
   {
@@ -1824,7 +1838,7 @@
   {
    "name": "auditor",
    "spec": "every 4h",
-   "last": "2027-01-01T21:46:14+00:00",
+   "last": "2027-01-02T02:17:54+00:00",
    "failed": false
   },
   {

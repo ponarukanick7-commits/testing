@@ -1,0 +1,15 @@
+{
+ "idea": "TLT:dip:n5",
+ "MARKET": "TLT, daily bars",
+ "RULE": "above the 200-day average, buy a 1-sigma 5-day pullback, sell above the 5-day average or after 10 bars; stop 3 ATR",
+ "WHO_PAYS": "forced seller: holders who need cash now and pay for immediacy",
+ "DATA": {
+  "source": "Yahoo v8 chart TLT",
+  "time": "2027-01-02T02:17:52+00:00",
+  "known_to": "2020-05-21"
+ },
+ "COSTS": {
+  "round_trip_bps": 8.0,
+  "gross_edge_bps": 18.0
+ }
+}

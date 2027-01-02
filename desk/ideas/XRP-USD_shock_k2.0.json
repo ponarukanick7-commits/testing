@@ -1,0 +1,15 @@
+{
+ "idea": "XRP-USD:shock:k2.0",
+ "MARKET": "XRP-USD, daily bars",
+ "RULE": "buy after a one-day fall of 2.0 sigma, sell after 5 bars; stop 3 ATR",
+ "WHO_PAYS": "crowded side: leveraged longs liquidated at any price",
+ "DATA": {
+  "source": "Yahoo v8 chart XRP-USD",
+  "time": "2027-01-02T02:17:47+00:00",
+  "known_to": "2024-04-01"
+ },
+ "COSTS": {
+  "round_trip_bps": 34.0,
+  "gross_edge_bps": 175.5
+ }
+}

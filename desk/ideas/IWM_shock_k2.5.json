@@ -1,0 +1,15 @@
+{
+ "idea": "IWM:shock:k2.5",
+ "MARKET": "IWM, daily bars",
+ "RULE": "buy after a one-day fall of 2.5 sigma, sell after 5 bars; stop 3 ATR",
+ "WHO_PAYS": "crowded side: leveraged longs liquidated at any price",
+ "DATA": {
+  "source": "Yahoo v8 chart IWM",
+  "time": "2027-01-02T02:17:51+00:00",
+  "known_to": "2020-05-20"
+ },
+ "COSTS": {
+  "round_trip_bps": 8.0,
+  "gross_edge_bps": 26.3
+ }
+}

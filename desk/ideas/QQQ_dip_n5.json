@@ -1,0 +1,15 @@
+{
+ "idea": "QQQ:dip:n5",
+ "MARKET": "QQQ, daily bars",
+ "RULE": "above the 200-day average, buy a 1-sigma 5-day pullback, sell above the 5-day average or after 10 bars; stop 3 ATR",
+ "WHO_PAYS": "forced seller: holders who need cash now and pay for immediacy",
+ "DATA": {
+  "source": "Yahoo v8 chart QQQ",
+  "time": "2027-01-02T02:17:51+00:00",
+  "known_to": "2020-05-20"
+ },
+ "COSTS": {
+  "round_trip_bps": 6.0,
+  "gross_edge_bps": 13.1
+ }
+}

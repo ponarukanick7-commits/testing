@@ -1,0 +1,372 @@
+{
+ "time": "2027-01-02T02:17:53+00:00",
+ "untested": 128,
+ "markets": {
+  "BTC-USD": {
+   "price": 47210.13,
+   "price_time": "2027-01-02T02:17:36+00:00",
+   "last_bar": "2026-12-31",
+   "source": "Yahoo v8 chart BTC-USD",
+   "ret_1d": -0.012315533729969408,
+   "ret_20d": 0.050984860074674954,
+   "ret_1y": -0.43636329548893726,
+   "vol_ann": 0.7199409435093577,
+   "vs_200d": -0.27484813710624445,
+   "volume_ratio": 0.6465642303107811,
+   "funding_7d_ann": 0.06646337142857141,
+   "funding_pctile_1y": 0.8027397260273973,
+   "funding_date": "2026-12-31",
+   "funding_estimated": false,
+   "oi_7d": null,
+   "news": {
+    "title": "Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback?",
+    "source": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-jan-1-220509211.html",
+    "time": "2027-01-01T22:05:09+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "ETH-USD": {
+   "price": 1547.74,
+   "price_time": "2027-01-02T02:17:38+00:00",
+   "last_bar": "2026-12-31",
+   "source": "Yahoo v8 chart ETH-USD",
+   "ret_1d": 0.0019143188076502504,
+   "ret_20d": 0.10284360489097844,
+   "ret_1y": -0.46154731026597084,
+   "vol_ann": 0.7190540423373339,
+   "vs_200d": -0.21397582994727682,
+   "volume_ratio": 0.624822662982843,
+   "funding_7d_ann": 0.047148092857142866,
+   "funding_pctile_1y": 0.6821917808219178,
+   "funding_date": "2026-12-31",
+   "funding_estimated": false,
+   "oi_7d": null,
+   "news": {
+    "title": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027",
+    "source": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-26-221603448.html",
+    "time": "2026-12-26T22:16:03+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "SOL-USD": {
+   "price": 58.11,
+   "price_time": "2027-01-02T02:17:35+00:00",
+   "last_bar": "2026-12-31",
+   "source": "Yahoo v8 chart SOL-USD",
+   "ret_1d": -0.010011477744972908,
+   "ret_20d": 0.04344138486198701,
+   "ret_1y": -0.5199283200955503,
+   "vol_ann": 0.7462906487758832,
+   "vs_200d": -0.2948192789707844,
+   "volume_ratio": 0.5840467360495046,
+   "funding_7d_ann": 0.0553423428571443,
+   "funding_pctile_1y": 0.8273972602739726,
+   "funding_date": "2026-12-31",
+   "funding_estimated": false,
+   "oi_7d": null,
+   "news": {
+    "title": "XRP or Solana: Which Has Benefited More From ETF Demand Since Launch?",
+    "source": "https://finance.yahoo.com/markets/crypto/articles/xrp-solana-benefited-more-etf-165339709.html",
+    "time": "2026-12-26T16:53:39+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "XRP-USD": {
+   "price": 0.7233,
+   "price_time": "2027-01-02T02:17:39+00:00",
+   "last_bar": "2026-12-31",
+   "source": "Yahoo v8 chart XRP-USD",
+   "ret_1d": -0.023530919063352584,
+   "ret_20d": -0.04599097212455738,
+   "ret_1y": -0.5983049550587335,
+   "vol_ann": 0.6875598589027965,
+   "vs_200d": -0.3539668079233299,
+   "volume_ratio": 0.5636357825599145,
+   "funding_7d_ann": 0.07009929285714293,
+   "funding_pctile_1y": 0.8958904109589041,
+   "funding_date": "2026-12-31",
+   "funding_estimated": false,
+   "oi_7d": null,
+   "news": {
+    "title": "Gemini Predicts How Much of XRP\u2019s Lost Value It Could Recover by 2028",
+    "source": "https://finance.yahoo.com/markets/crypto/articles/gemini-predicts-much-xrp-lost-195153933.html",
+    "time": "2026-12-31T19:51:53+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "BNB-USD": {
+   "price": 448.62,
+   "price_time": "2027-01-02T02:17:42+00:00",
+   "last_bar": "2026-12-31",
+   "source": "Yahoo v8 chart BNB-USD",
+   "ret_1d": -0.0007082328828845741,
+   "ret_20d": 0.03948836044260573,
+   "ret_1y": -0.4636409278565322,
+   "vol_ann": 0.6829954579833334,
+   "vs_200d": -0.25841675449921264,
+   "volume_ratio": 0.6148281051385649,
+   "funding_7d_ann": 0.05327122857142835,
+   "funding_pctile_1y": 0.8136986301369863,
+   "funding_date": "2026-12-31",
+   "funding_estimated": false,
+   "oi_7d": null,
+   "news": {
+    "title": "CZ's YZi Labs Buys Nearly 483,000 BNB Standard Shares, SEC Filing Shows",
+    "source": "https://finance.yahoo.com/markets/stocks/articles/czs-yzi-labs-buys-nearly-014500358.html",
+    "time": "2026-12-29T01:45:00+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "DOGE-USD": {
+   "price": 0.04392,
+   "price_time": "2027-01-02T02:17:41+00:00",
+   "last_bar": "2026-12-31",
+   "source": "Yahoo v8 chart DOGE-USD",
+   "ret_1d": -0.01893298265562282,
+   "ret_20d": -0.024906972104351888,
+   "ret_1y": -0.6068170647224971,
+   "vol_ann": 0.7962078377069277,
+   "vs_200d": -0.3668112071877273,
+   "volume_ratio": 0.6389846819525237,
+   "funding_7d_ann": 0.07940262142857145,
+   "funding_pctile_1y": 0.8958904109589041,
+   "funding_date": "2026-12-31",
+   "funding_estimated": false,
+   "oi_7d": null,
+   "news": {
+    "title": "Elon Musk\u2019s Grok Predicts Dogecoin\u2019s Price if Bitcoin Hits $100,000",
+    "source": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-grok-predicts-dogecoin-220208127.html",
+    "time": "2027-01-01T22:02:08+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "SPY": {
+   "price": 723.41,
+   "price_time": "2026-12-31T21:00:00+00:00",
+   "last_bar": "2026-12-31",
+   "source": "Yahoo v8 chart SPY",
+   "ret_1d": -0.008497707448512748,
+   "ret_20d": -0.01771850375053574,
+   "ret_1y": 0.06466757829661973,
+   "vol_ann": 0.2264246104476159,
+   "vs_200d": -0.014823222641138445,
+   "volume_ratio": 0.8266597893656623,
+   "news": {
+    "title": "Laugh at the Shoes All You Want. $1,000 in Crocs a Decade Ago Is Now Worth More Than $17,000",
+    "source": "https://finance.yahoo.com/markets/stocks/articles/laugh-shoes-want-1-000-215540221.html",
+    "time": "2027-01-01T21:55:40+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "QQQ": {
+   "price": 662.52,
+   "price_time": "2026-12-31T21:00:00+00:00",
+   "last_bar": "2026-12-31",
+   "source": "Yahoo v8 chart QQQ",
+   "ret_1d": -0.01061778190899132,
+   "ret_20d": -0.0038780444539394665,
+   "ret_1y": 0.0750795757097833,
+   "vol_ann": 0.3424507853426027,
+   "vs_200d": -0.03723718966115852,
+   "volume_ratio": 0.5662747626426398,
+   "news": {
+    "title": "Invesco QQQ's Unluckiest Buyers Waited Almost 15 Years to Break Even. Here's What $100 a Month Starting the Same Day Is Worth Now.",
+    "source": "https://finance.yahoo.com/markets/stocks/articles/invesco-qqqs-unluckiest-buyers-waited-234002830.html",
+    "time": "2027-01-01T23:40:02+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "IWM": {
+   "price": 259.94,
+   "price_time": "2026-12-31T21:00:00+00:00",
+   "last_bar": "2026-12-31",
+   "source": "Yahoo v8 chart IWM",
+   "ret_1d": -0.009563763188721097,
+   "ret_20d": -0.05768024683012929,
+   "ret_1y": 0.059407479297297394,
+   "vol_ann": 0.22662861341937066,
+   "vs_200d": -0.06822402188418164,
+   "volume_ratio": 0.66625589263137,
+   "news": {
+    "title": "Russell 2000 Today: What Small-Cap Investors Need to Know This Morning",
+    "source": "https://finance.yahoo.com/markets/stocks/articles/russell-2000-today-small-cap-150448592.html",
+    "time": "2026-12-31T15:04:48+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "EEM": {
+   "price": 56.42,
+   "price_time": "2026-12-31T21:00:00+00:00",
+   "last_bar": "2026-12-31",
+   "source": "Yahoo v8 chart EEM",
+   "ret_1d": 0.0008869831117250815,
+   "ret_20d": -0.04582357286401362,
+   "ret_1y": 0.04791898280291207,
+   "vol_ann": 0.3298844847776359,
+   "vs_200d": -0.09929868187170132,
+   "volume_ratio": 0.6085992341785306,
+   "news": {
+    "title": "3 ETFs For Owning Samsung As Chip Rules Reshape Risk",
+    "source": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-owning-samsung-chip-190952455.html",
+    "time": "2026-12-22T19:09:52+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "TLT": {
+   "price": 77.79,
+   "price_time": "2026-12-31T21:00:00+00:00",
+   "last_bar": "2026-12-31",
+   "source": "Yahoo v8 chart TLT",
+   "ret_1d": -0.017430810727987023,
+   "ret_20d": -0.02122819597916148,
+   "ret_1y": -0.0724378963777913,
+   "vol_ann": 0.11560449570332282,
+   "vs_200d": -0.04316322414871332,
+   "volume_ratio": 0.7653358392756535,
+   "news": {
+    "title": "The 10-Year Treasury Just Had Its Worst New Year\u2019s Eve Since Records Began in 1962",
+    "source": "https://finance.yahoo.com/markets/stocks/articles/10-treasury-just-had-worst-183252196.html",
+    "time": "2027-01-01T18:32:52+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "GLD": {
+   "price": 326.88,
+   "price_time": "2026-12-31T21:00:00+00:00",
+   "last_bar": "2026-12-31",
+   "source": "Yahoo v8 chart GLD",
+   "ret_1d": 0.014430666722354601,
+   "ret_20d": -0.025431557455543152,
+   "ret_1y": -0.18052597739026177,
+   "vol_ann": 0.26670970311543535,
+   "vs_200d": -0.157212104113006,
+   "volume_ratio": 0.6314821188460159,
+   "news": "NOT VERIFIED",
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "SLV": {
+   "price": 38.03,
+   "price_time": "2026-12-31T21:00:00+00:00",
+   "last_bar": "2026-12-31",
+   "source": "Yahoo v8 chart SLV",
+   "ret_1d": 0.04420649893728945,
+   "ret_20d": -0.05515530983113359,
+   "ret_1y": -0.44868082156342415,
+   "vol_ann": 0.4897375835617539,
+   "vs_200d": -0.32267569301933685,
+   "volume_ratio": 0.7671374142908253,
+   "news": "NOT VERIFIED",
+   "x_posts": "NOT VERIFIED (no X access)"
+  },
+  "USO": {
+   "price": 136.25,
+   "price_time": "2026-12-31T21:00:00+00:00",
+   "last_bar": "2026-12-31",
+   "source": "Yahoo v8 chart USO",
+   "ret_1d": 0.045583627908022395,
+   "ret_20d": -0.0633164188695804,
+   "ret_1y": 0.9536851759897018,
+   "vol_ann": 0.4284300479973534,
+   "vs_200d": 0.006751700077199052,
+   "volume_ratio": 0.6476030687742949,
+   "news": {
+    "title": "US and Israel launch major new round of strikes on Iran, raising prospect of renewed market disruption",
+    "source": "https://finance.yahoo.com/economy/article/us-and-israel-launch-major-new-round-of-strikes-on-iran-raising-prospect-of-renewed-market-disruption-234021853.html",
+    "time": "2027-01-02T02:09:37+00:00"
+   },
+   "x_posts": "NOT VERIFIED (no X access)"
+  }
+ },
+ "leads": [
+  {
+   "idea": "TLT:dip:n5",
+   "market": "TLT",
+   "family": "dip",
+   "heat": 1.893,
+   "source": "Yahoo v8 chart TLT",
+   "time": "2027-01-02T02:17:52+00:00",
+   "remaining": 1
+  },
+  {
+   "idea": "TLT:shock:k2.5",
+   "market": "TLT",
+   "family": "shock",
+   "heat": 1.207,
+   "source": "Yahoo v8 chart TLT",
+   "time": "2027-01-02T02:17:52+00:00",
+   "remaining": 1
+  },
+  {
+   "idea": "IWM:dip:n5",
+   "market": "IWM",
+   "family": "dip",
+   "heat": 1.116,
+   "source": "Yahoo v8 chart IWM",
+   "time": "2027-01-02T02:17:51+00:00",
+   "remaining": 1
+  },
+  {
+   "idea": "SPY:dip:n5",
+   "market": "SPY",
+   "family": "dip",
+   "heat": 0.84,
+   "source": "Yahoo v8 chart SPY",
+   "time": "2027-01-02T02:17:51+00:00",
+   "remaining": 1
+  },
+  {
+   "idea": "ETH-USD:crowd_short:q0.9",
+   "market": "ETH-USD",
+   "family": "crowd_short",
+   "heat": 0.729,
+   "source": "Yahoo v8 chart ETH-USD",
+   "time": "2027-01-02T02:17:43+00:00",
+   "remaining": 1
+  },
+  {
+   "idea": "QQQ:dip:n5",
+   "market": "QQQ",
+   "family": "dip",
+   "heat": 0.645,
+   "source": "Yahoo v8 chart QQQ",
+   "time": "2027-01-02T02:17:51+00:00",
+   "remaining": 1
+  },
+  {
+   "idea": "ETH-USD:trend:n50",
+   "market": "ETH-USD",
+   "family": "trend",
+   "heat": 0.582,
+   "source": "Yahoo v8 chart ETH-USD",
+   "time": "2027-01-02T02:17:43+00:00",
+   "remaining": 2
+  },
+  {
+   "idea": "IWM:shock:k2.5",
+   "market": "IWM",
+   "family": "shock",
+   "heat": 0.547,
+   "source": "Yahoo v8 chart IWM",
+   "time": "2027-01-02T02:17:51+00:00",
+   "remaining": 1
+  },
+  {
+   "idea": "GLD:shock:k2.5",
+   "market": "GLD",
+   "family": "shock",
+   "heat": 0.436,
+   "source": "Yahoo v8 chart GLD",
+   "time": "2027-01-02T02:17:52+00:00",
+   "remaining": 1
+  },
+  {
+   "idea": "XRP-USD:shock:k2.0",
+   "market": "XRP-USD",
+   "family": "shock",
+   "heat": 0.415,
+   "source": "Yahoo v8 chart XRP-USD",
+   "time": "2027-01-02T02:17:47+00:00",
+   "remaining": 2
+  }
+ ]
+}
