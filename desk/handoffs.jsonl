@@ -71,3 +71,11 @@
 {"time": "2027-01-02T02:17:54+00:00", "idea": "TLT:dip:n5", "evidence": "trials.csv: train Sharpe -0.05, 101 trades", "owner": "SKEPTIC", "next": "six gates"}
 {"time": "2027-01-02T02:17:54+00:00", "idea": "TLT:shock:k2.5", "evidence": "trials.csv: train Sharpe 0.15, 30 trades", "owner": "SKEPTIC", "next": "six gates"}
 {"time": "2027-01-02T02:17:54+00:00", "idea": "XRP-USD:shock:k2.0", "evidence": "trials.csv: train Sharpe -0.08, 50 trades", "owner": "SKEPTIC", "next": "six gates"}
+{"time": "2027-01-02T09:21:48+00:00", "idea": "ETH-USD:trend:n50", "evidence": "LUCK: t 2.23 (need 3.23 after 40 ideas)", "owner": "CHIEF", "next": "logged forever"}
+{"time": "2027-01-02T09:21:48+00:00", "idea": "IWM:dip:n5", "evidence": "LUCK: t 1.40 (need 3.23 after 40 ideas)", "owner": "CHIEF", "next": "logged forever"}
+{"time": "2027-01-02T09:21:48+00:00", "idea": "IWM:shock:k2.5", "evidence": "UNSEEN: Sharpe -0.17 on locked 30% (need 0.5)", "owner": "CHIEF", "next": "logged forever"}
+{"time": "2027-01-02T09:21:49+00:00", "idea": "QQQ:dip:n5", "evidence": "LUCK: t 1.30 (need 3.23 after 40 ideas)", "owner": "CHIEF", "next": "logged forever"}
+{"time": "2027-01-02T09:21:49+00:00", "idea": "SPY:dip:n5", "evidence": "LUCK: t 2.03 (need 3.23 after 40 ideas)", "owner": "CHIEF", "next": "logged forever"}
+{"time": "2027-01-02T09:21:49+00:00", "idea": "TLT:dip:n5", "evidence": "LUCK: t 0.52 (need 3.23 after 40 ideas)", "owner": "CHIEF", "next": "logged forever"}
+{"time": "2027-01-02T09:21:49+00:00", "idea": "TLT:shock:k2.5", "evidence": "UNSEEN: Sharpe -0.46 on locked 30% (need 0.5)", "owner": "CHIEF", "next": "logged forever"}
+{"time": "2027-01-02T09:21:50+00:00", "idea": "XRP-USD:shock:k2.0", "evidence": "UNSEEN: Sharpe -0.66 on locked 30% (need 0.5)", "owner": "CHIEF", "next": "logged forever"}

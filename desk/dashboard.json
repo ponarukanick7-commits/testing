@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:17:54+00:00",
+ "updated": "2027-01-02T09:21:50+00:00",
  "read": "2027-01-02T02:17:53+00:00",
  "runner": "github",
  "kill": null,
@@ -57,6 +57,10 @@
   },
   {
    "time": "2027-01-02T02:17:54+00:00",
+   "equity": "10000.0"
+  },
+  {
+   "time": "2027-01-02T09:21:50+00:00",
    "equity": "10000.0"
   }
  ],
@@ -189,7 +193,41 @@
    "market": "ETH-USD",
    "family": "trend",
    "variant": 50,
-   "verdict": null
+   "verdict": "KILL",
+   "time": "2027-01-02T09:21:48+00:00",
+   "reason": "LUCK: t 2.23 (need 3.23 after 40 ideas)",
+   "gates": [
+    {
+     "name": "RERUN",
+     "ok": true,
+     "detail": "Sharpe 0.833 vs logged 0.833"
+    },
+    {
+     "name": "UNSEEN",
+     "ok": true,
+     "detail": "Sharpe 0.58 on locked 30% (need 0.5)"
+    },
+    {
+     "name": "LUCK",
+     "ok": false,
+     "detail": "t 2.23 (need 3.23 after 40 ideas)"
+    },
+    {
+     "name": "DEFLATED",
+     "ok": false,
+     "detail": "0.21 (need 0.95)"
+    },
+    {
+     "name": "COSTS",
+     "ok": true,
+     "detail": "+29.4% of capital at 2x costs"
+    },
+    {
+     "name": "SIZE",
+     "ok": false,
+     "detail": "81 trades, halves +22.2% / +7.2%"
+    }
+   ]
   },
   {
    "market": "ETH-USD",
@@ -492,7 +530,41 @@
    "market": "XRP-USD",
    "family": "shock",
    "variant": 2.0,
-   "verdict": null
+   "verdict": "KILL",
+   "time": "2027-01-02T09:21:50+00:00",
+   "reason": "UNSEEN: Sharpe -0.66 on locked 30% (need 0.5)",
+   "gates": [
+    {
+     "name": "RERUN",
+     "ok": true,
+     "detail": "Sharpe -0.080 vs logged -0.080"
+    },
+    {
+     "name": "UNSEEN",
+     "ok": false,
+     "detail": "Sharpe -0.66 on locked 30% (need 0.5)"
+    },
+    {
+     "name": "LUCK",
+     "ok": false,
+     "detail": "t -0.75 (need 3.23 after 40 ideas)"
+    },
+    {
+     "name": "DEFLATED",
+     "ok": false,
+     "detail": "0.00 (need 0.95)"
+    },
+    {
+     "name": "COSTS",
+     "ok": false,
+     "detail": "-1.8% of capital at 2x costs"
+    },
+    {
+     "name": "SIZE",
+     "ok": false,
+     "detail": "70 trades, halves -0.6% / -1.2%"
+    }
+   ]
   },
   {
    "market": "XRP-USD",
@@ -803,7 +875,41 @@
    "market": "SPY",
    "family": "dip",
    "variant": 5,
-   "verdict": null
+   "verdict": "KILL",
+   "time": "2027-01-02T09:21:49+00:00",
+   "reason": "LUCK: t 2.03 (need 3.23 after 40 ideas)",
+   "gates": [
+    {
+     "name": "RERUN",
+     "ok": true,
+     "detail": "Sharpe 0.240 vs logged 0.240"
+    },
+    {
+     "name": "UNSEEN",
+     "ok": true,
+     "detail": "Sharpe 0.75 on locked 30% (need 0.5)"
+    },
+    {
+     "name": "LUCK",
+     "ok": false,
+     "detail": "t 2.03 (need 3.23 after 40 ideas)"
+    },
+    {
+     "name": "DEFLATED",
+     "ok": false,
+     "detail": "0.02 (need 0.95)"
+    },
+    {
+     "name": "COSTS",
+     "ok": true,
+     "detail": "+6.6% of capital at 2x costs"
+    },
+    {
+     "name": "SIZE",
+     "ok": true,
+     "detail": "167 trades, halves +3.0% / +3.6%"
+    }
+   ]
   },
   {
    "market": "SPY",
@@ -900,7 +1006,41 @@
    "market": "QQQ",
    "family": "dip",
    "variant": 5,
-   "verdict": null
+   "verdict": "KILL",
+   "time": "2027-01-02T09:21:49+00:00",
+   "reason": "LUCK: t 1.30 (need 3.23 after 40 ideas)",
+   "gates": [
+    {
+     "name": "RERUN",
+     "ok": true,
+     "detail": "Sharpe 0.076 vs logged 0.076"
+    },
+    {
+     "name": "UNSEEN",
+     "ok": true,
+     "detail": "Sharpe 0.69 on locked 30% (need 0.5)"
+    },
+    {
+     "name": "LUCK",
+     "ok": false,
+     "detail": "t 1.30 (need 3.23 after 40 ideas)"
+    },
+    {
+     "name": "DEFLATED",
+     "ok": false,
+     "detail": "0.00 (need 0.95)"
+    },
+    {
+     "name": "COSTS",
+     "ok": true,
+     "detail": "+4.5% of capital at 2x costs"
+    },
+    {
+     "name": "SIZE",
+     "ok": true,
+     "detail": "161 trades, halves +1.3% / +3.2%"
+    }
+   ]
   },
   {
    "market": "QQQ",
@@ -1028,7 +1168,41 @@
    "market": "IWM",
    "family": "dip",
    "variant": 5,
-   "verdict": null
+   "verdict": "KILL",
+   "time": "2027-01-02T09:21:48+00:00",
+   "reason": "LUCK: t 1.40 (need 3.23 after 40 ideas)",
+   "gates": [
+    {
+     "name": "RERUN",
+     "ok": true,
+     "detail": "Sharpe 0.150 vs logged 0.150"
+    },
+    {
+     "name": "UNSEEN",
+     "ok": true,
+     "detail": "Sharpe 0.58 on locked 30% (need 0.5)"
+    },
+    {
+     "name": "LUCK",
+     "ok": false,
+     "detail": "t 1.40 (need 3.23 after 40 ideas)"
+    },
+    {
+     "name": "DEFLATED",
+     "ok": false,
+     "detail": "0.00 (need 0.95)"
+    },
+    {
+     "name": "COSTS",
+     "ok": true,
+     "detail": "+3.7% of capital at 2x costs"
+    },
+    {
+     "name": "SIZE",
+     "ok": true,
+     "detail": "144 trades, halves +2.2% / +1.5%"
+    }
+   ]
   },
   {
    "market": "IWM",
@@ -1074,7 +1248,41 @@
    "market": "IWM",
    "family": "shock",
    "variant": 2.5,
-   "verdict": null
+   "verdict": "KILL",
+   "time": "2027-01-02T09:21:48+00:00",
+   "reason": "UNSEEN: Sharpe -0.17 on locked 30% (need 0.5)",
+   "gates": [
+    {
+     "name": "RERUN",
+     "ok": true,
+     "detail": "Sharpe 0.008 vs logged 0.008"
+    },
+    {
+     "name": "UNSEEN",
+     "ok": false,
+     "detail": "Sharpe -0.17 on locked 30% (need 0.5)"
+    },
+    {
+     "name": "LUCK",
+     "ok": false,
+     "detail": "t -0.19 (need 3.23 after 40 ideas)"
+    },
+    {
+     "name": "DEFLATED",
+     "ok": false,
+     "detail": "0.00 (need 0.95)"
+    },
+    {
+     "name": "COSTS",
+     "ok": false,
+     "detail": "-0.5% of capital at 2x costs"
+    },
+    {
+     "name": "SIZE",
+     "ok": false,
+     "detail": "75 trades, halves -0.8% / +0.3%"
+    }
+   ]
   },
   {
    "market": "IWM",
@@ -1253,7 +1461,41 @@
    "market": "TLT",
    "family": "dip",
    "variant": 5,
-   "verdict": null
+   "verdict": "KILL",
+   "time": "2027-01-02T09:21:49+00:00",
+   "reason": "LUCK: t 0.52 (need 3.23 after 40 ideas)",
+   "gates": [
+    {
+     "name": "RERUN",
+     "ok": true,
+     "detail": "Sharpe -0.053 vs logged -0.053"
+    },
+    {
+     "name": "UNSEEN",
+     "ok": true,
+     "detail": "Sharpe 0.65 on locked 30% (need 0.5)"
+    },
+    {
+     "name": "LUCK",
+     "ok": false,
+     "detail": "t 0.52 (need 3.23 after 40 ideas)"
+    },
+    {
+     "name": "DEFLATED",
+     "ok": false,
+     "detail": "0.00 (need 0.95)"
+    },
+    {
+     "name": "COSTS",
+     "ok": true,
+     "detail": "+1.2% of capital at 2x costs"
+    },
+    {
+     "name": "SIZE",
+     "ok": false,
+     "detail": "124 trades, halves -1.1% / +2.2%"
+    }
+   ]
   },
   {
    "market": "TLT",
@@ -1299,7 +1541,41 @@
    "market": "TLT",
    "family": "shock",
    "variant": 2.5,
-   "verdict": null
+   "verdict": "KILL",
+   "time": "2027-01-02T09:21:49+00:00",
+   "reason": "UNSEEN: Sharpe -0.46 on locked 30% (need 0.5)",
+   "gates": [
+    {
+     "name": "RERUN",
+     "ok": true,
+     "detail": "Sharpe 0.146 vs logged 0.146"
+    },
+    {
+     "name": "UNSEEN",
+     "ok": false,
+     "detail": "Sharpe -0.46 on locked 30% (need 0.5)"
+    },
+    {
+     "name": "LUCK",
+     "ok": false,
+     "detail": "t -0.29 (need 3.23 after 40 ideas)"
+    },
+    {
+     "name": "DEFLATED",
+     "ok": false,
+     "detail": "0.00 (need 0.95)"
+    },
+    {
+     "name": "COSTS",
+     "ok": false,
+     "detail": "-0.5% of capital at 2x costs"
+    },
+    {
+     "name": "SIZE",
+     "ok": false,
+     "detail": "48 trades, halves +1.3% / -1.9%"
+    }
+   ]
   },
   {
    "market": "TLT",
@@ -1820,25 +2096,25 @@
   {
    "name": "skeptic",
    "spec": "02:30",
-   "last": "2027-01-01T15:22:02+00:00",
+   "last": "2027-01-02T09:21:50+00:00",
    "failed": false
   },
   {
    "name": "risk",
    "spec": "05:30",
-   "last": "2027-01-01T15:22:02+00:00",
+   "last": "2027-01-02T09:21:50+00:00",
    "failed": false
   },
   {
    "name": "chief",
    "spec": "07:00",
-   "last": "2027-01-01T15:22:02+00:00",
+   "last": "2027-01-02T09:21:50+00:00",
    "failed": false
   },
   {
    "name": "auditor",
    "spec": "every 4h",
-   "last": "2027-01-02T02:17:54+00:00",
+   "last": "2027-01-02T09:21:50+00:00",
    "failed": false
   },
   {
